@@ -1,0 +1,27 @@
+# SwasthiQ - India's Connected Healthcare Ecosystem
+
+## About
+SwasthiQ is building India's connected healthcare ecosystem, streamlining patient care with AI-powered EMR, digital prescriptions, and seamless clinic management solutions.
+
+## Mission
+Think Care. Think SwasthiQ - We aim to transform healthcare delivery through technology, making quality healthcare accessible and efficient.
+
+## Products
+
+### Kaagazy
+Digital prescription and EMR solution for healthcare providers. Enables paperless clinic operations with smart templates and patient history management.
+
+### AI Scribe
+AI-powered medical documentation assistant that helps doctors create accurate clinical notes through voice-to-text and intelligent summarization.
+
+## Contact
+Website: https://swasthiq.lovable.app
+Contact Page: https://swasthiq.lovable.app/contact
+
+## Pages
+- Home: https://swasthiq.lovable.app/
+- About: https://swasthiq.lovable.app/about
+- Products: https://swasthiq.lovable.app/products
+- Kaagazy: https://swasthiq.lovable.app/kaagazy
+- AI Scribe: https://swasthiq.lovable.app/ai-scribe
+- Contact: https://swasthiq.lovable.app/contact
