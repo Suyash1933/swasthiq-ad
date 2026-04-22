@@ -111,7 +111,7 @@ ABDM-compliant platform."
               {/* next/image replacing <img> */}
               <div className="mb-3 kaagazy-logo-dark">
                 <Image
-                  src="/kaagazy-dark.jpg"
+                  src="/kaagazy-dark-v2.jpg"
                   alt="Kaagazy by SwasthiQ - AI-Powered EMR"
                   width={200}
                   height={48}
