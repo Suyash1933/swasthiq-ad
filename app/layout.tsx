@@ -70,6 +70,14 @@ export const metadata: Metadata = {
       "x-default": "/",
     },
   },
+  icons: {
+    icon: [
+      { url: "/favicon-32.png", type: "image/png", sizes: "32x32" },
+      { url: "/favicon-48.png", type: "image/png", sizes: "48x48" },
+      { url: "/icon-192.png", type: "image/png", sizes: "192x192" },
+    ],
+    apple: "/apple-icon.png",
+  },
   verification: {
     google: "", // Add your Google Search Console verification token here
   },

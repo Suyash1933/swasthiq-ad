@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { motion } from "framer-motion";
+import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 import { Layout } from "@/components/Layout";
 import { Mail, Send, Linkedin, Instagram, Facebook, Twitter, Youtube } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -72,6 +72,8 @@ export function ContactClient() {
   });
   const [errors, setErrors] = useState<Partial<Record<keyof ContactFormData, string>>>({});
 
+  const gridRef = useScrollReveal();
+
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
@@ -130,50 +132,38 @@ export function ContactClient() {
   return (
     <Layout>
       {/* Hero Section */}
-      <section className="pt-12 pb-20 lg:pt-20 lg:pb-32 bg-hero relative overflow-hidden">
+      <section className="pt-8 pb-12 lg:pt-20 lg:pb-32 bg-hero relative overflow-hidden">
         <div className="absolute inset-0">
           <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl" />
           <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-teal-400/5 rounded-full blur-3xl" />
         </div>
         <div className="relative container mx-auto px-4 lg:px-8">
           <div className="max-w-4xl mx-auto text-center">
-            <motion.span
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              className="inline-block px-4 py-1.5 rounded-full bg-glass border border-teal-400/20 text-teal-300 text-sm font-medium mb-6"
+            <span
+              className="inline-block px-4 py-1.5 rounded-full bg-glass border border-teal-400/20 text-teal-300 text-sm font-medium mb-6 animate-fade-in-up"
             >
               Contact Us
-            </motion.span>
-            <motion.h1
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.1 }}
-              className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-primary-foreground mb-6"
+            </span>
+            <h1
+              className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-primary-foreground mb-6 animate-fade-in-up [animation-delay:100ms]"
             >
               Contact SwasthiQ - Request a Demo or Get in Touch
-            </motion.h1>
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2 }}
-              className="text-lg text-navy-300 max-w-2xl mx-auto"
+            </h1>
+            <p
+              className="text-lg text-navy-300 max-w-2xl mx-auto animate-fade-in-up [animation-delay:200ms]"
             >
               Have questions about SwasthiQ or want to see a demo? Fill out the form below and our team will get back to you within 24 hours.
-            </motion.p>
+            </p>
           </div>
         </div>
       </section>
 
       {/* Contact Form Section */}
-      <section className="py-20 lg:py-32 bg-background">
+      <section className="py-12 lg:py-32 bg-background">
         <div className="container mx-auto px-4 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-16">
+          <div ref={gridRef} className="grid lg:grid-cols-2 gap-8 lg:gap-16">
             {/* Form */}
-            <motion.div
-              initial={{ opacity: 0, x: -20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-            >
+            <div className="reveal-fade-left">
               <h2 className="text-3xl font-display font-bold text-foreground mb-8">
                 Request a Demo
               </h2>
@@ -315,20 +305,15 @@ export function ContactClient() {
                   </p>
                 )}
               </form>
-            </motion.div>
+            </div>
 
             {/* Contact Info */}
-            <motion.div
-              initial={{ opacity: 0, x: 20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.2 }}
-            >
+            <div className="reveal-fade-right">
               <h2 className="text-3xl font-display font-bold text-foreground mb-8">
                 Get in Touch
               </h2>
               <div className="space-y-8">
-                <div className="bg-card rounded-2xl border border-border p-6">
+                <div className="bg-card rounded-2xl border border-border p-4 sm:p-6">
                   <div className="flex items-center gap-4 mb-4">
                     <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center">
                       <Mail className="w-6 h-6 text-accent" />
@@ -342,7 +327,7 @@ export function ContactClient() {
                   </div>
                 </div>
 
-                <div className="bg-card rounded-2xl border border-border p-6">
+                <div className="bg-card rounded-2xl border border-border p-4 sm:p-6">
                   <h3 className="font-semibold text-foreground mb-4">Connect With Us</h3>
                   <div className="flex items-center gap-3">
                     {socialLinks.map((social) => (
@@ -360,7 +345,7 @@ export function ContactClient() {
                   </div>
                 </div>
 
-                <div className="bg-card rounded-2xl border border-border p-6">
+                <div className="bg-card rounded-2xl border border-border p-4 sm:p-6">
                   <h3 className="font-semibold text-foreground mb-2">Founders</h3>
                   <div className="space-y-3 text-sm">
                     <div className="flex items-center justify-between">
@@ -378,7 +363,7 @@ export function ContactClient() {
                   </div>
                 </div>
               </div>
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>

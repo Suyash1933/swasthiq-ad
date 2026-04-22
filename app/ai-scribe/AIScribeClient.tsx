@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 import { Layout } from "@/components/Layout";
 import {
   Mic, AudioWaveform, Brain, FileText, Languages,
@@ -66,21 +66,24 @@ const workflow = [
 ];
 
 export function AIScribeClient() {
+  const featuresHeaderRef = useScrollReveal();
+  const featuresGridRef = useScrollReveal();
+  const howItWorksHeaderRef = useScrollReveal();
+  const howItWorksGridRef = useScrollReveal();
+  const ctaRef = useScrollReveal();
+
   return (
     <Layout>
       {/* Hero Section */}
-      <section className="pt-12 pb-20 lg:pt-20 lg:pb-32 bg-hero relative overflow-hidden">
+      <section className="pt-8 pb-12 lg:pt-20 lg:pb-32 bg-hero relative overflow-hidden">
         <div className="absolute inset-0">
           <div className="absolute top-1/3 left-1/3 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl animate-pulse-soft" />
           <div className="absolute bottom-1/3 right-1/3 w-80 h-80 bg-teal-400/5 rounded-full blur-3xl" />
         </div>
 
         <div className="relative container mx-auto px-4 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <motion.div
-              initial={{ opacity: 0, x: -20 }}
-              animate={{ opacity: 1, x: 0 }}
-            >
+          <div className="grid lg:grid-cols-2 gap-6 lg:gap-12 items-center">
+            <div className="animate-fade-in-up">
               <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-glass border border-teal-400/20 text-teal-300 text-sm font-medium mb-6">
                 <AudioWaveform size={16} />
                 AI-Powered Documentation
@@ -107,14 +110,9 @@ export function AIScribeClient() {
   </Button>
 </Link>
               </div>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, scale: 0.95 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ delay: 0.2 }}
-              className="relative"
-            >
+            <div className="animate-fade-in-up [animation-delay:200ms] relative">
               <div className="bg-navy-700/50 rounded-3xl border border-navy-600/50 p-8 backdrop-blur-sm">
                 <div className="flex items-center justify-between mb-6">
                   <div className="flex items-center gap-3">
@@ -152,53 +150,38 @@ export function AIScribeClient() {
                   </div>
                 </div>
               </div>
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>
 
       {/* Features Grid */}
-      <section className="py-20 lg:py-32 bg-background">
+      <section className="py-12 lg:py-32 bg-background">
         <div className="container mx-auto px-4 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <motion.span
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+          <div ref={featuresHeaderRef} className="text-center max-w-3xl mx-auto mb-16 reveal-fade-up">
+            <span
               className="inline-block px-4 py-1.5 rounded-full bg-accent/10 text-accent text-sm font-medium mb-4"
             >
               Features
-            </motion.span>
-            <motion.h2
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.1 }}
-              className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-foreground mb-4"
+            </span>
+            <h2
+              className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-foreground mb-4 reveal-blur delay-100"
             >
               Documentation That Works For You
-            </motion.h2>
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.2 }}
+            </h2>
+            <p
               className="text-lg text-muted-foreground"
             >
               Designed by doctors, for doctors. Every feature is built to reduce
               administrative burden while improving clinical documentation quality.
-            </motion.p>
+            </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div ref={featuresGridRef} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 stagger-children">
             {features.map((feature, index) => (
-              <motion.div
+              <div
                 key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
-                className="group p-8 rounded-2xl bg-card border border-border hover:border-accent/30 hover:shadow-card transition-all duration-300"
+                className="group p-5 sm:p-8 rounded-2xl bg-card border border-border hover:border-accent/30 hover:shadow-card transition-all duration-300 reveal-scale"
               >
                 <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-5 group-hover:bg-accent/20 transition-colors">
                   <feature.icon className="w-6 h-6 text-accent" />
@@ -209,44 +192,33 @@ export function AIScribeClient() {
                 <p className="text-muted-foreground leading-relaxed">
                   {feature.description}
                 </p>
-              </motion.div>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
       {/* How It Works */}
-      <section className="py-20 lg:py-32 bg-navy-50">
+      <section className="py-12 lg:py-32 bg-navy-50">
         <div className="container mx-auto px-4 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <motion.span
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+          <div ref={howItWorksHeaderRef} className="text-center max-w-3xl mx-auto mb-16 reveal-blur">
+            <span
               className="inline-block px-4 py-1.5 rounded-full bg-accent/10 text-accent text-sm font-medium mb-4"
             >
               How It Works
-            </motion.span>
-            <motion.h2
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.1 }}
+            </span>
+            <h2
               className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-foreground"
             >
               Four Simple Steps
-            </motion.h2>
+            </h2>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div ref={howItWorksGridRef} className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-8 stagger-children">
             {workflow.map((item, index) => (
-              <motion.div
+              <div
                 key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.15 }}
-                className="relative text-center"
+                className="relative text-center reveal-fade-up"
               >
                 <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-accent text-accent-foreground text-2xl font-display font-bold mb-6">
                   {item.step}
@@ -258,42 +230,31 @@ export function AIScribeClient() {
                   {item.title}
                 </h3>
                 <p className="text-sm text-muted-foreground">{item.description}</p>
-              </motion.div>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
       {/* CTA */}
-      <section className="py-20 lg:py-32 bg-hero relative overflow-hidden">
+      <section className="py-12 lg:py-32 bg-hero relative overflow-hidden">
         <div className="absolute inset-0">
           <div className="absolute top-1/2 left-1/4 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl" />
         </div>
-        <div className="relative container mx-auto px-4 lg:px-8 text-center">
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-primary-foreground mb-6"
+        <div ref={ctaRef} className="relative container mx-auto px-4 lg:px-8 text-center">
+          <h2
+            className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-primary-foreground mb-6 reveal-blur"
           >
             Ready to Transform Your Documentation?
-          </motion.h2>
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.1 }}
-            className="text-lg text-navy-300 mb-8 max-w-2xl mx-auto"
+          </h2>
+          <p
+            className="text-lg text-navy-300 mb-8 max-w-2xl mx-auto reveal-fade-up delay-100"
           >
             Join thousands of doctors who have reclaimed their time with AI Scribe.
             Part of the Kaagazy EMR platform.
-          </motion.p>
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.2 }}
-            className="flex flex-wrap justify-center gap-4"
+          </p>
+          <div
+            className="flex flex-wrap justify-center gap-4 reveal-fade-up delay-200"
           >
             <a href="https://ai.kaagazy.com" target="_blank" rel="noopener noreferrer">
               <Button size="lg" className="bg-teal-500 text-navy-900 hover:bg-teal-400 font-semibold">
@@ -311,7 +272,7 @@ export function AIScribeClient() {
                 View All Products
               </Button>
             </Link>
-          </motion.div>
+          </div>
         </div>
       </section>
     </Layout>

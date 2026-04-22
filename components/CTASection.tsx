@@ -9,7 +9,7 @@ export const CTASection = () => {
   const sectionRef = useScrollReveal({ threshold: 0.2 });
 
   return (
-    <section className="py-20 lg:py-32 bg-hero relative overflow-hidden">
+    <section className="py-12 lg:py-32 bg-hero relative overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0" aria-hidden="true">
         <div className="absolute top-1/2 left-1/4 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl" />
@@ -26,7 +26,7 @@ export const CTASection = () => {
             management, AI-powered clinical notes, and ABDM-compliant records -
             set up in under 30 minutes.
           </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 reveal-fade-up delay-200">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 reveal-fade-up delay-200">
             <a
               href="/kaagazy"
               rel="noopener noreferrer"

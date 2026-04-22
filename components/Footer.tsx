@@ -82,7 +82,7 @@ export const Footer = () => {
                 alt="SwasthiQ - AI-Powered Healthcare Platform"
                 width={500}
                 height={400}
-                className="h-20 w-auto"
+                className="h-14 sm:h-16 lg:h-20 w-auto"
               />
             </Link>
             <p className="text-base font-medium text-teal-400 mt-3 mb-1.5">
@@ -184,7 +184,7 @@ export const Footer = () => {
                   href={social.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-9 h-9 rounded-lg bg-navy-800 flex items-center justify-center text-navy-300 hover:text-accent hover:bg-navy-700 transition-colors"
+                  className="w-10 h-10 sm:w-9 sm:h-9 rounded-lg bg-navy-800 flex items-center justify-center text-navy-300 hover:text-accent hover:bg-navy-700 transition-colors"
                   aria-label={social.label}
                 >
                   <social.icon size={16} aria-hidden="true" />

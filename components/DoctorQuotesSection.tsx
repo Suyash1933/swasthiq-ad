@@ -45,7 +45,7 @@ export const DoctorQuotesSection = () => {
 
   return (
     <section
-      className="py-20 lg:py-32 bg-background"
+      className="py-12 lg:py-32 bg-background"
       aria-label="Doctor testimonials and trust signals"
     >
       <div className="container mx-auto px-4 lg:px-8">
@@ -68,7 +68,7 @@ export const DoctorQuotesSection = () => {
           {quotes.map((item, index) => (
             <figure
               key={index}
-              className="relative p-8 rounded-2xl bg-card border border-border hover:border-accent/30 hover:shadow-card transition-all duration-300 reveal-fade-up"
+              className="relative p-5 sm:p-8 rounded-2xl bg-card border border-border hover:border-accent/30 hover:shadow-card transition-all duration-300 reveal-fade-up"
               itemScope
               itemType="https://schema.org/Review"
             >

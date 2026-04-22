@@ -122,16 +122,16 @@ export function KaagazyClient() {
   return (
     <Layout>
       {/* Hero Section - CSS animations for instant paint */}
-      <section className="pt-16 pb-24 lg:pt-24 lg:pb-36 bg-hero relative overflow-hidden">
+      <section className="pt-10 pb-16 lg:pt-24 lg:pb-36 bg-hero relative overflow-hidden">
         <div className="absolute inset-0">
-          <div className="absolute top-1/3 left-1/4 w-[500px] h-[500px] bg-teal-500/8 rounded-full blur-[100px]" />
-          <div className="absolute bottom-1/4 right-1/3 w-[400px] h-[400px] bg-teal-400/5 rounded-full blur-[80px]" />
+          <div className="absolute top-1/3 left-1/4 w-[300px] h-[300px] lg:w-[500px] lg:h-[500px] bg-teal-500/8 rounded-full blur-[100px]" />
+          <div className="absolute bottom-1/4 right-1/3 w-[250px] h-[250px] lg:w-[400px] lg:h-[400px] bg-teal-400/5 rounded-full blur-[80px]" />
         </div>
 
         <div className="relative container mx-auto px-4 lg:px-8">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="flex justify-center mb-10 animate-fade-in-up">
-              <Image src="/kaagazy1.png" alt="Kaagazy - AI-Powered EMR by SwasthiQ" width={200} height={80} className="h-20 w-auto" />
+            <div className="flex justify-center mb-6 lg:mb-10 animate-fade-in-up">
+              <Image src="/kaagazy1.png" alt="Kaagazy - AI-Powered EMR by SwasthiQ" width={100} height={50} className="h-12 w-auto" />
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-7xl font-display font-bold text-primary-foreground mb-6 leading-tight animate-fade-in-up [animation-delay:100ms]">
               Healthcare at{" "}
@@ -177,7 +177,7 @@ export function KaagazyClient() {
       {/* Stats Bar */}
       <section className="py-14 bg-background border-b border-border">
         <div className="container mx-auto px-4 lg:px-8">
-          <div ref={statsRef} className="grid grid-cols-2 lg:grid-cols-4 gap-8 stagger-children">
+          <div ref={statsRef} className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-8 stagger-children">
             {stats.map((stat, index) => (
               <div key={index} className="text-center reveal-fade-up">
                 <div className="text-3xl lg:text-4xl font-display font-bold text-accent mb-1">
@@ -213,11 +213,11 @@ export function KaagazyClient() {
             </h2>
           </div>
 
-          <div ref={featuresGridRef} className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 stagger-children">
+          <div ref={featuresGridRef} className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 stagger-children">
             {coreFeatures.map((feature, index) => (
               <div
                 key={index}
-                className="group relative p-7 rounded-2xl bg-card border border-border hover:border-accent/40 hover:shadow-lg transition-all duration-300 reveal-scale"
+                className="group relative p-5 sm:p-7 rounded-2xl bg-card border border-border hover:border-accent/40 hover:shadow-lg transition-all duration-300 reveal-scale"
               >
                 <div className="w-11 h-11 rounded-xl bg-accent/10 flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-white transition-all duration-300">
                   <feature.icon className="w-5 h-5 text-accent group-hover:text-white transition-colors duration-300" />
@@ -237,7 +237,7 @@ export function KaagazyClient() {
       {/* Benefits Section */}
       <section className="py-20 lg:py-28 bg-background">
         <div className="container mx-auto px-4 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+          <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-start">
             <div ref={benefitsLeftRef}>
               <span className="inline-block px-4 py-1.5 rounded-full bg-accent/10 text-accent text-sm font-medium mb-4 reveal-fade-up">
                 Clinical Intelligence
@@ -268,7 +268,7 @@ export function KaagazyClient() {
               </div>
             </div>
 
-            <div ref={benefitsRightRef} className="grid grid-cols-2 gap-3 lg:sticky lg:top-24 stagger-children">
+            <div ref={benefitsRightRef} className="grid grid-cols-1 sm:grid-cols-2 gap-3 lg:sticky lg:top-24 stagger-children">
               {additionalFeatures.map((feature, index) => (
                 <div
                   key={index}
@@ -297,7 +297,7 @@ export function KaagazyClient() {
               India&apos;s healthcare landscape is evolving rapidly. The shift to digital is no longer optional - it&apos;s essential.
             </p>
           </div>
-          <div ref={whyNowGridRef} className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-4xl mx-auto stagger-children">
+          <div ref={whyNowGridRef} className="grid grid-cols-1 md:grid-cols-3 gap-3 sm:gap-5 max-w-4xl mx-auto stagger-children">
             {whyNowCards.map((item, index) => (
               <div
                 key={index}
@@ -315,7 +315,7 @@ export function KaagazyClient() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 lg:py-28 bg-hero relative overflow-hidden">
+      <section className="py-12 lg:py-28 bg-hero relative overflow-hidden">
         <div className="absolute inset-0">
           <div className="absolute top-1/2 left-1/4 w-96 h-96 bg-teal-500/10 rounded-full blur-[100px]" />
           <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-teal-400/5 rounded-full blur-[80px]" />

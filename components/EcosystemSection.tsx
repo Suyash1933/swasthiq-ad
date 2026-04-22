@@ -44,7 +44,7 @@ export const EcosystemSection = () => {
   const gridRef = useScrollReveal({ threshold: 0.1 });
 
   return (
-    <section className="py-20 lg:py-32 bg-background">
+    <section className="py-12 lg:py-32 bg-background">
       <div className="container mx-auto px-4 lg:px-8">
         {/* Header */}
         <div ref={headerRef} className="text-center max-w-3xl mx-auto mb-16">
@@ -64,7 +64,7 @@ export const EcosystemSection = () => {
           {ecosystemItems.map((item, index) => (
             <div
               key={index}
-              className="group relative p-8 rounded-2xl bg-card border border-border hover:border-accent/30 hover:shadow-card transition-all duration-300 reveal-scale"
+              className="group relative p-5 sm:p-8 rounded-2xl bg-card border border-border hover:border-accent/30 hover:shadow-card transition-all duration-300 reveal-scale"
             >
               <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-5 group-hover:bg-accent/20 transition-colors">
                 <item.icon className="w-6 h-6 text-accent" />

@@ -37,7 +37,7 @@ export const HeroSection = () => {
         aria-hidden="true"
       />
 
-      <div className="relative container mx-auto px-4 lg:px-8 pt-20 lg:pt-32 pb-16 lg:pb-24">
+      <div className="relative container mx-auto px-4 lg:px-8 pt-16 lg:pt-32 pb-16 lg:pb-24">
         <div className="max-w-5xl mx-auto text-center">
           {/* Tagline badge - CSS animation, no JS overhead */}
           <div
@@ -69,7 +69,7 @@ export const HeroSection = () => {
 
           {/* Trust badges - inline SEO signals above the fold */}
           <div
-            className="flex flex-wrap items-center justify-center gap-3 mb-10 animate-fade-in-up [animation-delay:250ms]"
+            className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10 animate-fade-in-up [animation-delay:250ms]"
           >
             {trustBadges.map((badge) => (
               <span
@@ -119,7 +119,7 @@ export const HeroSection = () => {
 
           {/* Stats - proof points */}
           <div
-            className="mt-16 lg:mt-24 grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 animate-fade-in-up [animation-delay:400ms]"
+            className="mt-16 lg:mt-24 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 animate-fade-in-up [animation-delay:400ms]"
           >
             {stats.map((stat, index) => (
               <div

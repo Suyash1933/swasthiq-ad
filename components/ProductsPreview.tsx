@@ -11,7 +11,7 @@ export const ProductsPreview = () => {
   const teaserRef = useScrollReveal({ threshold: 0.2 });
 
   return (
-    <section className="py-20 lg:py-32 bg-background">
+    <section className="py-12 lg:py-32 bg-background">
       <div className="container mx-auto px-4 lg:px-8">
         {/* Header */}
         <div ref={headerRef} className="text-center max-w-3xl mx-auto mb-16">
@@ -24,11 +24,11 @@ export const ProductsPreview = () => {
         </div>
 
         {/* Products Grid */}
-        <div ref={gridRef} className="grid lg:grid-cols-2 gap-8 stagger-children">
+        <div ref={gridRef} className="grid lg:grid-cols-2 gap-4 sm:gap-8 stagger-children">
           {/* Kaagazy */}
           <div className="group relative bg-card rounded-3xl border border-border overflow-hidden hover:shadow-xl transition-all duration-500 reveal-fade-left">
             <div className="absolute inset-0 bg-gradient-to-br from-accent/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
-            <div className="relative p-8 lg:p-10">
+            <div className="relative p-5 sm:p-8 lg:p-10">
               <div className="flex items-center gap-3 mb-6">
                 <div className="w-12 h-12 rounded-xl bg-hero flex items-center justify-center">
                   <FileText className="w-6 h-6 text-teal-400" />
@@ -62,7 +62,7 @@ export const ProductsPreview = () => {
           {/* AI Scribe */}
           <div className="group relative bg-card rounded-3xl border border-border overflow-hidden hover:shadow-xl transition-all duration-500 reveal-fade-right">
             <div className="absolute inset-0 bg-gradient-to-br from-accent/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
-            <div className="relative p-8 lg:p-10">
+            <div className="relative p-5 sm:p-8 lg:p-10">
               <div className="flex items-center gap-3 mb-6">
                 <div className="w-12 h-12 rounded-xl bg-hero flex items-center justify-center">
                   <Mic className="w-6 h-6 text-teal-400" />
@@ -95,9 +95,9 @@ export const ProductsPreview = () => {
         </div>
 
         {/* Consumer App Teaser */}
-        <div ref={teaserRef} className="mt-8 p-8 lg:p-10 rounded-3xl bg-hero relative overflow-hidden reveal-fade-up">
+        <div ref={teaserRef} className="mt-8 p-5 sm:p-8 lg:p-10 rounded-3xl bg-hero relative overflow-hidden reveal-fade-up">
           <div className="absolute top-0 right-0 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl" />
-          <div className="relative flex flex-col lg:flex-row items-center justify-between gap-8">
+          <div className="relative flex flex-col lg:flex-row items-center justify-between gap-4 sm:gap-8">
             <div className="flex items-center gap-4">
               <div className="w-14 h-14 rounded-xl bg-teal-500/20 flex items-center justify-center">
                 <Zap className="w-7 h-7 text-teal-400" />

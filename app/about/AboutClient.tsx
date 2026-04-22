@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 import { Layout } from "@/components/Layout";
 import {
   Target, Lightbulb, Users, Shield, Sparkles,
@@ -75,60 +75,57 @@ const founders = [
 ];
 
 export function AboutClient() {
+  const storyLeftRef = useScrollReveal();
+  const storyRightRef = useScrollReveal();
+  const valuesHeaderRef = useScrollReveal();
+  const timelineHeaderRef = useScrollReveal();
+  const timelineItemsRef = useScrollReveal();
+  const foundersHeaderRef = useScrollReveal();
+  const foundersGridRef = useScrollReveal();
+  const ctaRef = useScrollReveal();
+
   return (
     <Layout>
       {/* Hero Section */}
-      <section className="pt-12 pb-20 lg:pt-20 lg:pb-32 bg-hero relative overflow-hidden">
+      <section className="pt-8 pb-12 lg:pt-20 lg:pb-32 bg-hero relative overflow-hidden">
         <div className="absolute inset-0">
           <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl" />
           <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-teal-400/5 rounded-full blur-3xl" />
         </div>
         <div className="relative container mx-auto px-4 lg:px-8">
           <div className="max-w-4xl mx-auto text-center">
-            <motion.span
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              className="inline-block px-4 py-1.5 rounded-full bg-glass border border-teal-400/20 text-teal-300 text-sm font-medium mb-6"
+            <span
+              className="inline-block px-4 py-1.5 rounded-full bg-glass border border-teal-400/20 text-teal-300 text-sm font-medium mb-6 animate-fade-in-up"
             >
               About SwasthiQ
-            </motion.span>
-            <motion.h1
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.1 }}
-              className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-primary-foreground mb-6"
+            </span>
+            <h1
+              className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-primary-foreground mb-6 animate-fade-in-up [animation-delay:100ms]"
             >
               About SwasthiQ - India&apos;s Connected Healthcare Company
-            </motion.h1>
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2 }}
-              className="text-lg text-navy-300 max-w-2xl mx-auto"
+            </h1>
+            <p
+              className="text-lg text-navy-300 max-w-2xl mx-auto animate-fade-in-up [animation-delay:200ms]"
             >
               SwasthiQ is a health intelligence company focused on building a connected
               and continuous care ecosystem for India.
-            </motion.p>
+            </p>
           </div>
         </div>
       </section>
 
       {/* Story Section */}
-      <section className="py-20 lg:py-32 bg-background">
+      <section className="py-12 lg:py-32 bg-background">
         <div className="container mx-auto px-4 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
-            <motion.div
-              initial={{ opacity: 0, x: -20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-            >
-              <span className="inline-block px-4 py-1.5 rounded-full bg-accent/10 text-accent text-sm font-medium mb-4">
+          <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+            <div ref={storyLeftRef}>
+              <span className="inline-block px-4 py-1.5 rounded-full bg-accent/10 text-accent text-sm font-medium mb-4 reveal-fade-left">
                 Our Story
               </span>
-              <h2 className="text-3xl md:text-4xl font-display font-bold text-foreground mb-6">
+              <h2 className="text-3xl md:text-4xl font-display font-bold text-foreground mb-6 reveal-fade-left">
                 Born from a Simple Observation
               </h2>
-              <div className="space-y-4 text-muted-foreground leading-relaxed">
+              <div className="space-y-4 text-muted-foreground leading-relaxed reveal-fade-left">
                 <p>
                   India does not lack doctors, tests, or clinics. It lacks a connected ecosystem.
                   Patients carry fragmented records. Clinics work with outdated or siloed systems.
@@ -144,15 +141,10 @@ export function AboutClient() {
                   AI systems designed to simplify how healthcare information flows and how care is delivered.
                 </p>
               </div>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, x: 20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.2 }}
-            >
-              <div className="space-y-6">
+            <div ref={storyRightRef}>
+              <div className="space-y-6 reveal-fade-right">
                 <div className="bg-card rounded-2xl border border-border p-8">
                   <div className="flex items-center gap-4 mb-4">
                     <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center">
@@ -180,85 +172,63 @@ export function AboutClient() {
                   </p>
                 </div>
               </div>
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>
 
       {/* Values Section */}
-      <section className="py-20 lg:py-32 bg-navy-50">
+      <section className="py-12 lg:py-32 bg-navy-50">
         <div className="container mx-auto px-4 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <motion.span
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="inline-block px-4 py-1.5 rounded-full bg-accent/10 text-accent text-sm font-medium mb-4"
+          <div className="text-center max-w-3xl mx-auto mb-16" ref={valuesHeaderRef}>
+            <span
+              className="inline-block px-4 py-1.5 rounded-full bg-accent/10 text-accent text-sm font-medium mb-4 reveal-blur"
             >
               Our Values
-            </motion.span>
-            <motion.h2
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.1 }}
-              className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-foreground"
+            </span>
+            <h2
+              className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-foreground reveal-blur"
             >
               What We Stand For
-            </motion.h2>
+            </h2>
           </div>
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 stagger-children">
             {values.map((value, index) => (
-              <motion.div
+              <div
                 key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
-                className="text-center p-8"
+                className="text-center p-8 reveal-scale"
               >
                 <div className="w-16 h-16 rounded-2xl bg-accent/10 flex items-center justify-center mx-auto mb-6">
                   <value.icon className="w-8 h-8 text-accent" />
                 </div>
                 <h3 className="text-xl font-display font-semibold text-foreground mb-3">{value.title}</h3>
                 <p className="text-muted-foreground">{value.description}</p>
-              </motion.div>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
       {/* Timeline Section */}
-      <section className="py-20 lg:py-32 bg-background">
+      <section className="py-12 lg:py-32 bg-background">
         <div className="container mx-auto px-4 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <motion.span
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="inline-block px-4 py-1.5 rounded-full bg-accent/10 text-accent text-sm font-medium mb-4"
+          <div className="text-center max-w-3xl mx-auto mb-16" ref={timelineHeaderRef}>
+            <span
+              className="inline-block px-4 py-1.5 rounded-full bg-accent/10 text-accent text-sm font-medium mb-4 reveal-blur"
             >
               Our Journey
-            </motion.span>
-            <motion.h2
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.1 }}
-              className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-foreground"
+            </span>
+            <h2
+              className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-foreground reveal-blur"
             >
               Building the Future
-            </motion.h2>
+            </h2>
           </div>
-          <div className="max-w-3xl mx-auto">
+          <div className="max-w-3xl mx-auto stagger-children" ref={timelineItemsRef}>
             {timeline.map((item, index) => (
-              <motion.div
+              <div
                 key={index}
-                initial={{ opacity: 0, x: -20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
-                className="flex gap-6 mb-8 last:mb-0"
+                className="flex gap-6 mb-8 last:mb-0 reveal-fade-left"
               >
                 <div className="flex flex-col items-center">
                   <div className="w-12 h-12 rounded-full bg-accent flex items-center justify-center text-accent-foreground font-bold text-sm">
@@ -273,53 +243,38 @@ export function AboutClient() {
                   <h3 className="text-lg font-display font-semibold text-foreground mt-1 mb-2">{item.title}</h3>
                   <p className="text-muted-foreground">{item.description}</p>
                 </div>
-              </motion.div>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
       {/* Founders Section */}
-      <section className="py-20 lg:py-32 bg-navy-50">
+      <section className="py-12 lg:py-32 bg-navy-50">
         <div className="container mx-auto px-4 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <motion.span
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="inline-block px-4 py-1.5 rounded-full bg-accent/10 text-accent text-sm font-medium mb-4"
+          <div className="text-center max-w-3xl mx-auto mb-16" ref={foundersHeaderRef}>
+            <span
+              className="inline-block px-4 py-1.5 rounded-full bg-accent/10 text-accent text-sm font-medium mb-4 reveal-blur"
             >
               Our Leadership
-            </motion.span>
-            <motion.h2
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.1 }}
-              className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-foreground mb-4"
+            </span>
+            <h2
+              className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-foreground mb-4 reveal-blur"
             >
               Meet the Founders
-            </motion.h2>
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.2 }}
-              className="text-lg text-muted-foreground"
+            </h2>
+            <p
+              className="text-lg text-muted-foreground reveal-blur"
             >
               Driven by personal experiences and a shared vision to build the healthcare
               future India deserves.
-            </motion.p>
+            </p>
           </div>
-          <div className="grid lg:grid-cols-2 gap-8">
+          <div className="grid lg:grid-cols-2 gap-8 stagger-children" ref={foundersGridRef}>
             {founders.map((founder, index) => (
-              <motion.div
+              <div
                 key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
-                className="bg-card rounded-2xl border border-border p-8"
+                className="bg-card rounded-2xl border border-border p-5 sm:p-8 reveal-fade-up"
               >
                 <div className="flex items-start gap-4 mb-6">
                   <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-accent/20 to-navy-100 flex items-center justify-center text-2xl font-display font-bold text-accent/50">
@@ -361,43 +316,32 @@ export function AboutClient() {
                     Email
                   </a>
                 </div>
-              </motion.div>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 lg:py-32 bg-hero relative overflow-hidden">
+      <section className="py-12 lg:py-32 bg-hero relative overflow-hidden">
         <div className="absolute inset-0">
           <div className="absolute top-1/2 left-1/4 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl" />
         </div>
         <div className="relative container mx-auto px-4 lg:px-8">
-          <div className="max-w-3xl mx-auto text-center">
-            <motion.h2
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="text-3xl md:text-4xl font-display font-bold text-primary-foreground mb-6"
+          <div className="max-w-3xl mx-auto text-center" ref={ctaRef}>
+            <h2
+              className="text-3xl md:text-4xl font-display font-bold text-primary-foreground mb-6 reveal-blur"
             >
               Ready to Transform Your Practice?
-            </motion.h2>
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.1 }}
-              className="text-navy-300 mb-8"
+            </h2>
+            <p
+              className="text-navy-300 mb-8 reveal-fade-up delay-100"
             >
               Have questions about SwasthiQ or want to partner with us?
               We&apos;d love to hear from you.
-            </motion.p>
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.2 }}
-              className="flex flex-wrap justify-center gap-4"
+            </p>
+            <div
+              className="flex flex-wrap justify-center gap-4 reveal-fade-up delay-200"
             >
               <Link href="/contact">
                 <Button size="lg" className="bg-teal-500 text-navy-900 hover:bg-teal-400 font-semibold gap-2">
@@ -410,7 +354,7 @@ export function AboutClient() {
                   Explore Our Products
                 </Button>
               </Link>
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>

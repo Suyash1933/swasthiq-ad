@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 import { Layout } from "@/components/Layout";
 import Image from "next/image";
 import {
@@ -55,10 +55,19 @@ const kaagazyFeatures = [
 ];
 
 export function ProductsClient() {
+  const kaagazyLeftRef = useScrollReveal();
+  const kaagazyRightRef = useScrollReveal();
+  const aiScribeLeftRef = useScrollReveal();
+  const aiScribeRightRef = useScrollReveal();
+  const statsRef = useScrollReveal();
+  const consumerLeftRef = useScrollReveal();
+  const consumerRightRef = useScrollReveal();
+  const pricingRef = useScrollReveal();
+
   return (
     <Layout>
       {/* Hero Section */}
-      <section className="pt-12 pb-20 lg:pt-20 lg:pb-32 bg-hero relative overflow-hidden">
+      <section className="pt-12 pb-12 lg:pt-20 lg:pb-32 bg-hero relative overflow-hidden">
         <div className="absolute inset-0">
           <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl" />
           <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-teal-400/5 rounded-full blur-3xl" />
@@ -66,56 +75,47 @@ export function ProductsClient() {
 
         <div className="relative container mx-auto px-4 lg:px-8">
           <div className="max-w-4xl mx-auto text-center">
-            <motion.span
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              className="inline-block px-4 py-1.5 rounded-full bg-glass border border-teal-400/20 text-teal-300 text-sm font-medium mb-6"
+            <span
+              className="inline-block px-4 py-1.5 rounded-full bg-glass border border-teal-400/20 text-teal-300 text-sm font-medium mb-6 animate-fade-in-up"
             >
               Our Ecosystem
-            </motion.span>
-            <motion.h1
-  initial={{ opacity: 0, y: 20 }}
-  animate={{ opacity: 1, y: 0 }}
-  transition={{ delay: 0.1 }}
-  className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-primary-foreground mb-6"
+            </span>
+            <h1
+  className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-primary-foreground mb-6 animate-fade-in-up [animation-delay:100ms]"
 >
   <span className="text-gradient-hero">
-    Kaagazy EMR & AI Scribe.  
+    Kaagazy EMR & AI Scribe.
   </span>{"    "}
   Clinic Management Software Built for India's 1.1M+ Private Clinics
-</motion.h1>
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2 }}
-              className="text-lg text-navy-300 max-w-2xl mx-auto"
+</h1>
+            <p
+              className="text-lg text-navy-300 max-w-2xl mx-auto animate-fade-in-up [animation-delay:200ms]"
             >
               From AI-powered OPD documentation to patient health
 records and lab integrations - SwasthiQ connects every
 touchpoint of Indian healthcare into one paperless,
 ABDM-compliant platform."
-            </motion.p>
+            </p>
           </div>
         </div>
       </section>
 
       {/* Kaagazy Section */}
-      <section className="py-20 lg:py-32 bg-background">
+      <section className="py-20 lg:py-32 bg-white">
         <div className="container mx-auto px-4 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-16 items-center mb-20">
-            <motion.div
-              initial={{ opacity: 0, x: -20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+          <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center mb-20">
+            <div
+              ref={kaagazyLeftRef}
+              className="reveal-fade-left"
             >
               {/* next/image replacing <img> */}
-              <div className="flex items-center gap-3 mb-6">
+              <div className="mb-6">
                 <Image
                   src="/kaagazy-dark.jpg"
                   alt="Kaagazy by SwasthiQ - AI-Powered EMR"
                   width={280}
                   height={224}
-                  className="h-56 w-auto mix-blend-multiply"
+                  className="h-56 w-auto"
                 />
               </div>
               <p className="text-sm text-accent font-medium mb-2">
@@ -163,17 +163,14 @@ billing in under 90 seconds. Write less. Heal more.
                   </Button>
                 </Link>
               </div>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, x: 20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.2 }}
-              className="relative"
+            <div
+              ref={kaagazyRightRef}
+              className="relative reveal-fade-right"
             >
-              <div className="bg-card rounded-3xl border border-border shadow-card p-8">
-                <div className="grid grid-cols-2 gap-4">
+              <div className="bg-card rounded-3xl border border-border shadow-card p-5 sm:p-8">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
                   {kaagazyFeatures.map((feature, index) => (
                     <div
                       key={index}
@@ -190,22 +187,20 @@ billing in under 90 seconds. Write less. Heal more.
                   ))}
                 </div>
               </div>
-            </motion.div>
+            </div>
           </div>
           {/* AI Scribe Section */}
 <section className="py-20 lg:py-32 bg-background">
   <div className="container mx-auto px-4 lg:px-8">
-    <div className="grid lg:grid-cols-2 gap-16 items-center">
+    <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
 
       {/* LEFT: FEATURE BOX (same style as Kaagazy right side) */}
-      <motion.div
-        initial={{ opacity: 0, x: -20 }}
-        whileInView={{ opacity: 1, x: 0 }}
-        viewport={{ once: true }}
-        className="relative"
+      <div
+        ref={aiScribeLeftRef}
+        className="relative reveal-fade-right"
       >
-        <div className="bg-card rounded-3xl border border-border shadow-card p-8">
-          <div className="grid grid-cols-2 gap-4">
+        <div className="bg-card rounded-3xl border border-border shadow-card p-5 sm:p-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
             {[
               {
                 icon: Mic,
@@ -253,13 +248,12 @@ billing in under 90 seconds. Write less. Heal more.
             ))}
           </div>
         </div>
-      </motion.div>
+      </div>
 
       {/* RIGHT: CONTENT */}
-      <motion.div
-        initial={{ opacity: 0, x: 20 }}
-        whileInView={{ opacity: 1, x: 0 }}
-        viewport={{ once: true }}
+      <div
+        ref={aiScribeRightRef}
+        className="reveal-fade-left"
       >
         <p className="text-sm text-accent font-medium mb-2">
           AI-Powered Documentation
@@ -306,29 +300,27 @@ billing in under 90 seconds. Write less. Heal more.
   </Button>
 </Link>
         </div>
-      </motion.div>
+      </div>
     </div>
   </div>
 </section>
 
           {/* Market Stats */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="bg-navy-50 rounded-3xl p-8 lg:p-12"
+          <div
+            ref={statsRef}
+            className="bg-navy-50 rounded-3xl p-8 lg:p-12 reveal-blur"
           >
             <h2 className="text-2xl font-display font-bold text-foreground mb-8 text-center">
               Why Indian Clinics Are Going Digital Now?
             </h2>
-            <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 stagger-children">
               {[
                 { value: "$1.13B", label: "ndia's EMR software market by 2030 (backed, stable ecosystem)" },
                 { value: "1M+", label: "private clinics across India" },
                 { value: "<20%", label: "have clinic management software yet. Be among the first " },
                 { value: "700K", label: "clinics ready to go paperlesstoday" },
               ].map((stat, index) => (
-                <div key={index} className="text-center">
+                <div key={index} className="text-center reveal-fade-up">
                   <div className="text-3xl lg:text-4xl font-display font-bold text-accent mb-2">
                     {stat.value}
                   </div>
@@ -338,21 +330,19 @@ billing in under 90 seconds. Write less. Heal more.
                 </div>
               ))}
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
       {/* Consumer App Section */}
       <section className="py-20 lg:py-32 bg-navy-50">
         <div className="container mx-auto px-4 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
-            <motion.div
-              initial={{ opacity: 0, scale: 0.95 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true }}
-              className="order-2 lg:order-1"
+          <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+            <div
+              ref={consumerLeftRef}
+              className="order-2 lg:order-1 reveal-fade-up"
             >
-              <div className="bg-hero rounded-3xl p-8 lg:p-12 relative overflow-hidden">
+              <div className="bg-hero rounded-3xl p-5 sm:p-8 lg:p-12 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-64 h-64 bg-teal-500/10 rounded-full blur-3xl" />
                 <div className="relative">
                   <div className="flex items-center gap-4 mb-6">
@@ -383,13 +373,11 @@ billing in under 90 seconds. Write less. Heal more.
                   </div>
                 </div>
               </div>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, x: 20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              className="order-1 lg:order-2"
+            <div
+              ref={consumerRightRef}
+              className="order-1 lg:order-2 reveal-fade-up"
             >
               <div className="flex items-center gap-3 mb-6">
                 <div className="w-14 h-14 rounded-xl bg-accent/10 flex items-center justify-center">
@@ -434,7 +422,7 @@ seamless access to your clinic's records, anytime.
               >
                 Coming Soon
               </Button>
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>
@@ -442,11 +430,9 @@ seamless access to your clinic's records, anytime.
       {/* Contact Sales CTA */}
       <section className="py-20 lg:py-32 bg-background">
         <div className="container mx-auto px-4 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="max-w-3xl mx-auto text-center"
+          <div
+            ref={pricingRef}
+            className="max-w-3xl mx-auto text-center reveal-blur"
           >
             <span className="inline-block px-4 py-1.5 rounded-full bg-accent/10 text-accent text-sm font-medium mb-4">
               For every clinic size"
@@ -471,7 +457,7 @@ custom quote.
                 </Button>
               </Link>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
     </Layout>

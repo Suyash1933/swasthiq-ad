@@ -16,7 +16,7 @@ export const VisionSection = () => {
   const statsRef = useScrollReveal({ threshold: 0.2 });
 
   return (
-    <section className="py-20 lg:py-32 bg-navy-50">
+    <section className="py-12 lg:py-32 bg-navy-50">
       <div className="container mx-auto px-4 lg:px-8">
         {/* Header */}
         <div ref={headerRef} className="text-center max-w-3xl mx-auto mb-16">
@@ -29,9 +29,9 @@ export const VisionSection = () => {
         </div>
 
         {/* Problem / Solution / Impact Cards */}
-        <div ref={cardsRef} className="grid lg:grid-cols-3 gap-8 stagger-children">
+        <div ref={cardsRef} className="grid lg:grid-cols-3 gap-4 sm:gap-8 stagger-children">
           {/* The Problem */}
-          <div className="relative p-8 rounded-2xl bg-card border border-border reveal-fade-left">
+          <div className="relative p-5 sm:p-8 rounded-2xl bg-card border border-border reveal-fade-left">
             <div className="w-14 h-14 rounded-xl bg-destructive/10 flex items-center justify-center mb-6">
               <AlertTriangle className="w-7 h-7 text-destructive" />
             </div>
@@ -44,7 +44,7 @@ export const VisionSection = () => {
           </div>
 
           {/* Our Solution */}
-          <div className="relative p-8 rounded-2xl bg-hero border border-navy-600/30 reveal-fade-up">
+          <div className="relative p-5 sm:p-8 rounded-2xl bg-hero border border-navy-600/30 reveal-fade-up">
             <div className="w-14 h-14 rounded-xl bg-teal-500/20 flex items-center justify-center mb-6">
               <Lightbulb className="w-7 h-7 text-teal-400" />
             </div>
@@ -57,7 +57,7 @@ export const VisionSection = () => {
           </div>
 
           {/* The Impact */}
-          <div className="relative p-8 rounded-2xl bg-card border border-border reveal-fade-right">
+          <div className="relative p-5 sm:p-8 rounded-2xl bg-card border border-border reveal-fade-right">
             <div className="w-14 h-14 rounded-xl bg-accent/10 flex items-center justify-center mb-6">
               <TrendingUp className="w-7 h-7 text-accent" />
             </div>
@@ -71,7 +71,7 @@ export const VisionSection = () => {
         </div>
 
         {/* Bottom Stats */}
-        <div ref={statsRef} className="mt-16 grid grid-cols-2 lg:grid-cols-4 gap-6 stagger-children">
+        <div ref={statsRef} className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 stagger-children">
           {visionStats.map((item, index) => (
             <div
               key={index}

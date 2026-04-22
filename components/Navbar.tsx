@@ -45,7 +45,7 @@ export const Navbar = () => {
               width={160}
               height={80}
               priority
-              className="h-20 w-auto"
+              className="h-14 sm:h-16 lg:h-20 w-auto"
             />
           </Link>
 
@@ -82,7 +82,7 @@ export const Navbar = () => {
           {/* Mobile Menu Toggle */}
           <button
             onClick={toggleMenu}
-            className="lg:hidden p-2 rounded-lg hover:bg-secondary transition-colors"
+            className="lg:hidden p-3 rounded-lg hover:bg-secondary transition-colors"
             aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
             aria-expanded={isOpen}
             aria-controls="mobile-menu"

@@ -60,7 +60,7 @@ export const FAQSection = () => {
 
   return (
     <section
-      className="py-20 lg:py-32 bg-navy-50"
+      className="py-12 lg:py-32 bg-navy-50"
       aria-label="Frequently Asked Questions about SwasthiQ"
     >
       <div className="container mx-auto px-4 lg:px-8">
