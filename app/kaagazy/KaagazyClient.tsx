@@ -131,7 +131,7 @@ export function KaagazyClient() {
         <div className="relative container mx-auto px-4 lg:px-8">
           <div className="max-w-4xl mx-auto text-center">
             <div className="flex justify-center mb-4 animate-fade-in-up">
-              <Image src="/kaagazy1.png" alt="Kaagazy - AI-Powered EMR by SwasthiQ" width={220} height={54} className="kaagazy-logo-light-img" />
+              <Image src="/kaagazy1.png" alt="Kaagazy - AI-Powered EMR by SwasthiQ" width={220} height={54} style={{ height: '40px', width: 'auto' }} />
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-7xl font-display font-bold text-primary-foreground mb-6 leading-tight animate-fade-in-up [animation-delay:100ms]">
               Healthcare at{" "}
