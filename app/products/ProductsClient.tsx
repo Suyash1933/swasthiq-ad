@@ -109,13 +109,13 @@ ABDM-compliant platform."
               className="reveal-fade-left"
             >
               {/* next/image replacing <img> */}
-              <div className="mb-6">
+              <div className="mb-3 kaagazy-logo-dark">
                 <Image
                   src="/kaagazy-dark.jpg"
                   alt="Kaagazy by SwasthiQ - AI-Powered EMR"
-                  width={280}
-                  height={224}
-                  className="h-56 w-auto"
+                  width={200}
+                  height={48}
+                  className="kaagazy-logo-dark-img"
                 />
               </div>
               <p className="text-sm text-accent font-medium mb-2">

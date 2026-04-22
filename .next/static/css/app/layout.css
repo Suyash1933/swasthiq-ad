@@ -1034,9 +1034,6 @@ h1, h2, h3, h4, h5, h6 {
 .h-5 {
   height: 1.25rem;
 }
-.h-56 {
-  height: 14rem;
-}
 .h-6 {
   height: 1.5rem;
 }
@@ -2435,6 +2432,26 @@ h1, h2, h3, h4, h5, h6 {
 .animate-pulse-soft {
     animation: pulse-soft 3s ease-in-out infinite;
   }
+/* Kaagazy logo - dark variant (black text, light backgrounds) */
+.kaagazy-logo-dark-img {
+    height: 2.25rem;  /* 36px */
+    width: auto;
+  }
+@media (min-width: 640px) {
+    .kaagazy-logo-dark-img {
+      height: 2.75rem;  /* 44px */
+    }
+  }
+/* Kaagazy logo - light variant (white text, dark backgrounds) */
+.kaagazy-logo-light-img {
+    height: 2rem;  /* 32px */
+    width: auto;
+  }
+@media (min-width: 640px) {
+    .kaagazy-logo-light-img {
+      height: 2.5rem;  /* 40px */
+    }
+  }
 .\[animation-delay\:100ms\] {
   animation-delay: 100ms;
 }
@@ -3824,10 +3841,6 @@ h1, h2, h3, h4, h5, h6 {
 
   .lg\:col-span-5 {
     grid-column: span 5 / span 5;
-  }
-
-  .lg\:mb-10 {
-    margin-bottom: 2.5rem;
   }
 
   .lg\:mt-24 {
