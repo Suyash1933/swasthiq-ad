@@ -22,7 +22,7 @@ export const HeroSection = () => {
   return (
     <section
       className="relative min-h-[90vh] bg-hero overflow-hidden"
-      aria-label="SwasthiQ — AI-Powered EMR for Indian Clinics"
+      aria-label="SwasthiQ - AI-Powered EMR for Indian Clinics"
     >
       {/* Background Elements */}
       <div className="absolute inset-0" aria-hidden="true">
@@ -39,7 +39,7 @@ export const HeroSection = () => {
 
       <div className="relative container mx-auto px-4 lg:px-8 pt-20 lg:pt-32 pb-16 lg:pb-24">
         <div className="max-w-5xl mx-auto text-center">
-          {/* Tagline badge — CSS animation, no JS overhead */}
+          {/* Tagline badge - CSS animation, no JS overhead */}
           <div
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-glass border border-teal-400/20 mb-8 animate-fade-in-up"
           >
@@ -49,7 +49,7 @@ export const HeroSection = () => {
             </span>
           </div>
 
-          {/* H1 — SEO primary keyword above the fold */}
+          {/* H1 - SEO primary keyword above the fold */}
           <h1
             className="text-4xl md:text-5xl lg:text-7xl font-display font-bold text-primary-foreground leading-tight mb-6 animate-fade-in-up [animation-delay:100ms]"
           >
@@ -58,16 +58,16 @@ export const HeroSection = () => {
             Clinic Management Software
           </h1>
 
-          {/* Subtitle — secondary keywords */}
+          {/* Subtitle - secondary keywords */}
           <p
             className="text-lg md:text-xl text-navy-300 max-w-3xl mx-auto mb-8 leading-relaxed animate-fade-in-up [animation-delay:200ms]"
           >
             Kaagazy Clinic OS helps Indian doctors complete OPD documentation in
-            90 seconds — with voice AI, ABDM-compliant records, and paperless
+            90 seconds - with voice AI, ABDM-compliant records, and paperless
             clinic workflows built for 1.1M+ private clinics.
           </p>
 
-          {/* Trust badges — inline SEO signals above the fold */}
+          {/* Trust badges - inline SEO signals above the fold */}
           <div
             className="flex flex-wrap items-center justify-center gap-3 mb-10 animate-fade-in-up [animation-delay:250ms]"
           >
@@ -86,7 +86,7 @@ export const HeroSection = () => {
             ))}
           </div>
 
-          {/* CTA Buttons — Book a Demo ABOVE THE FOLD */}
+          {/* CTA Buttons - Book a Demo ABOVE THE FOLD */}
           <div
             className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-in-up [animation-delay:300ms]"
           >
@@ -100,7 +100,7 @@ export const HeroSection = () => {
                   className="mr-2 h-5 w-5"
                   aria-hidden="true"
                 />
-                Book a Demo — Free
+                Book a Demo - Free
               </Button>
             </Link>
 
@@ -117,7 +117,7 @@ export const HeroSection = () => {
             </Link>
           </div>
 
-          {/* Stats — proof points */}
+          {/* Stats - proof points */}
           <div
             className="mt-16 lg:mt-24 grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 animate-fade-in-up [animation-delay:400ms]"
           >

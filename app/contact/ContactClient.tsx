@@ -150,7 +150,7 @@ export function ContactClient() {
               transition={{ delay: 0.1 }}
               className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-primary-foreground mb-6"
             >
-              Contact SwasthiQ — Request a Demo or Get in Touch
+              Contact SwasthiQ - Request a Demo or Get in Touch
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 20 }}

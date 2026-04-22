@@ -39,7 +39,7 @@ export const VisionSection = () => {
               The Problem
             </h3>
             <p className="text-muted-foreground leading-relaxed">
-              Most Indian clinics still rely on paper records, fragmented lab reports, and manual billing — causing missed diagnoses and 5-6 hours of daily admin. The right clinic management software eliminates this entirely.
+              Most Indian clinics still rely on paper records, fragmented lab reports, and manual billing - causing missed diagnoses and 5-6 hours of daily admin. The right clinic management software eliminates this entirely.
             </p>
           </div>
 

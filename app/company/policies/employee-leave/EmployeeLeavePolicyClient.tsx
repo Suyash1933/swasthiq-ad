@@ -24,8 +24,8 @@ const restrictedHolidays2026 = [
   { no: 3, date: "26 Aug", day: "Wednesday", holiday: "Milad-un-Nabi (Id-e-Milad)" },
   { no: 4, date: "28 Aug", day: "Friday", holiday: "Raksha Bandhan" },
   { no: 5, date: "4 Sep", day: "Friday", holiday: "Krishna Janmashtami" },
-  { no: 6, date: "5 Sep", day: "Saturday", holiday: "Onam (Thiruvonam) — regional" },
-  { no: 7, date: "17–21 Oct", day: "Sat–Wed", holiday: "Durga Puja / Navratri — regional" },
+  { no: 6, date: "5 Sep", day: "Saturday", holiday: "Onam (Thiruvonam) - regional" },
+  { no: 7, date: "17–21 Oct", day: "Sat–Wed", holiday: "Durga Puja / Navratri - regional" },
   { no: 8, date: "15 Nov", day: "Sunday", holiday: "Chhath Puja" },
 ];
 

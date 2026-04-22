@@ -27,14 +27,14 @@ export const metadata: Metadata = {
     title:
       "Kaagazy | India's Fastest AI-Powered EMR & Clinic Management Software",
     description:
-      "Kaagazy by SwasthiQ — complete OPD documentation in 90 seconds with voice AI, digital prescriptions, and ABDM-compliant records. Built for Indian doctors.",
+      "Kaagazy by SwasthiQ - complete OPD documentation in 90 seconds with voice AI, digital prescriptions, and ABDM-compliant records. Built for Indian doctors.",
     url: "https://www.swasthiq.in/kaagazy",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Kaagazy — AI-Powered EMR by SwasthiQ",
+        alt: "Kaagazy - AI-Powered EMR by SwasthiQ",
       },
     ],
   },
@@ -75,7 +75,7 @@ const breadcrumbSchema = {
 const productSchema = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  name: "Kaagazy — AI-Powered EMR by SwasthiQ",
+  name: "Kaagazy - AI-Powered EMR by SwasthiQ",
   applicationCategory: "HealthApplication",
   operatingSystem: "Web, iOS, Android",
   url: "https://www.kaagazy.com",

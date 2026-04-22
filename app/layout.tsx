@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: "%s | SwasthiQ",
   },
   description:
-    "SwasthiQ is India's AI-powered clinic management platform. Kaagazy EMR completes OPD documentation in 90 seconds — ABDM compliant, voice AI, digital prescriptions for 1.1M+ private clinics.",
+    "SwasthiQ is India's AI-powered clinic management platform. Kaagazy EMR completes OPD documentation in 90 seconds - ABDM compliant, voice AI, digital prescriptions for 1.1M+ private clinics.",
   keywords: [
     "clinic management software India",
     "EMR software India",
@@ -43,14 +43,14 @@ export const metadata: Metadata = {
     type: "website",
     title: "SwasthiQ | AI-Powered EMR & Clinic Management Software for India",
     description:
-      "India's AI-powered clinic management platform. Kaagazy EMR completes OPD documentation in 90 seconds — ABDM compliant, voice AI, digital prescriptions.",
+      "India's AI-powered clinic management platform. Kaagazy EMR completes OPD documentation in 90 seconds - ABDM compliant, voice AI, digital prescriptions.",
     url: "https://www.swasthiq.in",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "SwasthiQ — India's AI-Powered Healthcare Platform",
+        alt: "SwasthiQ - India's AI-Powered Healthcare Platform",
       },
     ],
   },
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     creator: "@swasthiq",
     title: "SwasthiQ | AI-Powered EMR & Clinic Management Software for India",
     description:
-      "India's AI-powered clinic management platform. Kaagazy EMR completes OPD documentation in 90 seconds — ABDM compliant.",
+      "India's AI-powered clinic management platform. Kaagazy EMR completes OPD documentation in 90 seconds - ABDM compliant.",
     images: ["/og-image.png"],
   },
   alternates: {
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
   category: "healthcare technology",
 };
 
-// Organization JSON-LD — site-wide
+// Organization JSON-LD - site-wide
 const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
@@ -84,7 +84,7 @@ const organizationSchema = {
   url: "https://www.swasthiq.in",
   logo: "https://www.swasthiq.in/swasthiq-full-logo.png",
   description:
-    "SwasthiQ is India's AI-powered connected healthcare ecosystem — combining Kaagazy EMR, AI Scribe, and digital health infrastructure to help 1.1M+ private clinics go paperless and deliver ABDM-compliant care.",
+    "SwasthiQ is India's AI-powered connected healthcare ecosystem - combining Kaagazy EMR, AI Scribe, and digital health infrastructure to help 1.1M+ private clinics go paperless and deliver ABDM-compliant care.",
   foundingDate: "2023",
   founders: [{ "@type": "Person", name: "SwasthiQ Team" }],
   areaServed: {
@@ -106,11 +106,11 @@ const organizationSchema = {
   ],
 };
 
-// SoftwareApplication JSON-LD — Kaagazy product
+// SoftwareApplication JSON-LD - Kaagazy product
 const softwareApplicationSchema = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  name: "Kaagazy — AI-Powered EMR by SwasthiQ",
+  name: "Kaagazy - AI-Powered EMR by SwasthiQ",
   applicationCategory: "HealthApplication",
   operatingSystem: "Web, iOS, Android",
   url: "https://www.kaagazy.com",

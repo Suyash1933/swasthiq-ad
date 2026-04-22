@@ -70,7 +70,7 @@ export const Footer = () => {
       <div className="container mx-auto px-4 lg:px-8">
         {/* Main footer content */}
         <div className="py-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-y-10 gap-x-8">
-          {/* Brand — spans 5 cols on desktop */}
+          {/* Brand - spans 5 cols on desktop */}
           <div className="lg:col-span-5">
             <Link
               href="/"
@@ -79,7 +79,7 @@ export const Footer = () => {
             >
               <Image
                 src="/swasthiq-full-logo.png"
-                alt="SwasthiQ — AI-Powered Healthcare Platform"
+                alt="SwasthiQ - AI-Powered Healthcare Platform"
                 width={500}
                 height={400}
                 className="h-20 w-auto"
@@ -89,14 +89,14 @@ export const Footer = () => {
               Think Care. Think SwasthiQ.
             </p>
             <p className="text-navy-300 text-sm leading-relaxed max-w-md">
-              SwasthiQ is India&apos;s AI-powered clinic management platform —
+              SwasthiQ is India&apos;s AI-powered clinic management platform -
               combining Kaagazy EMR, AI Scribe, and digital health
               infrastructure to help 1.1M+ private clinics go paperless and
               deliver connected, ABDM-compliant care at scale.
             </p>
           </div>
 
-          {/* Ecosystem — spans 2 cols */}
+          {/* Ecosystem - spans 2 cols */}
           <div className="lg:col-span-2">
             <h3 className="font-display font-semibold text-primary-foreground mb-3">
               Ecosystem
@@ -115,7 +115,7 @@ export const Footer = () => {
             </ul>
           </div>
 
-          {/* Company — spans 2 cols */}
+          {/* Company - spans 2 cols */}
           <div className="lg:col-span-2">
             <h3 className="font-display font-semibold text-primary-foreground mb-3">
               Company
@@ -164,7 +164,7 @@ export const Footer = () => {
             </ul>
           </div> */}
 
-          {/* Get in Touch — spans 3 cols */}
+          {/* Get in Touch - spans 3 cols */}
           <div className="lg:col-span-3">
             <h3 className="font-display font-semibold text-primary-foreground mb-3">
               Get in Touch

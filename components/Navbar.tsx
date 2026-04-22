@@ -33,15 +33,15 @@ export const Navbar = () => {
     >
       <div className="container mx-auto px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 lg:h-20">
-          {/* Logo — next/image for performance */}
+          {/* Logo - next/image for performance */}
           <Link
             href="/"
             className="flex items-center"
-            aria-label="SwasthiQ — Go to homepage"
+            aria-label="SwasthiQ - Go to homepage"
           >
             <Image
               src="/swasthiq-full-logo.png"
-              alt="SwasthiQ — India's Connected Healthcare Ecosystem"
+              alt="SwasthiQ - India's Connected Healthcare Ecosystem"
               width={160}
               height={80}
               priority

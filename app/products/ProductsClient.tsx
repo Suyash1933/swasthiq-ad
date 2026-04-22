@@ -91,7 +91,7 @@ export function ProductsClient() {
               className="text-lg text-navy-300 max-w-2xl mx-auto"
             >
               From AI-powered OPD documentation to patient health
-records and lab integrations — SwasthiQ connects every
+records and lab integrations - SwasthiQ connects every
 touchpoint of Indian healthcare into one paperless,
 ABDM-compliant platform."
             </motion.p>
@@ -111,11 +111,11 @@ ABDM-compliant platform."
               {/* next/image replacing <img> */}
               <div className="flex items-center gap-3 mb-6">
                 <Image
-                  src="/kaagazy1.png"
-                  alt="Kaagazy by SwasthiQ — AI-Powered EMR"
+                  src="/kaagazy-dark.jpg"
+                  alt="Kaagazy by SwasthiQ - AI-Powered EMR"
                   width={280}
                   height={224}
-                  className="h-56 w-auto"
+                  className="h-56 w-auto mix-blend-multiply"
                 />
               </div>
               <p className="text-sm text-accent font-medium mb-2">
@@ -123,7 +123,7 @@ ABDM-compliant platform."
               </p>
               <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
                 Kaagazy is India's fastest cloud-based OPD
-management software — AI-powered EMR that
+management software - AI-powered EMR that
 completes patient records, e-prescriptions, and clinic
 billing in under 90 seconds. Write less. Heal more.
               </p>
@@ -131,7 +131,7 @@ billing in under 90 seconds. Write less. Heal more.
                 {[
                   "Fastest OPD management software for Indian clinics. ",
                   "AI clinical notes that make EMRs effortless.",
-                  "ABDM & FHIR compliant EMR — ready from day one ",
+                  "ABDM & FHIR compliant EMR - ready from day one ",
                   "Offline-first clinic software, syncs automatically",
                 ].map((item, index) => (
                   <div key={index} className="flex items-center gap-3">
@@ -210,7 +210,7 @@ billing in under 90 seconds. Write less. Heal more.
               {
                 icon: Mic,
                 title: "Voice-First Input",
-                desc: "Speak naturally during consultations — no typing needed.",
+                desc: "Speak naturally during consultations - no typing needed.",
               },
               {
                 icon: Zap,
@@ -266,13 +266,13 @@ billing in under 90 seconds. Write less. Heal more.
         </p>
 
         <h2 className="text-3xl font-display font-bold text-foreground mb-4">
-          AI Scribe — Write Less. Heal More.
+          AI Scribe - Write Less. Heal More.
         </h2>
 
         <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
           AI Scribe is a voice-first EMR documentation system for Indian doctors.
           Record consultations, generate structured clinical notes, and complete
-          OPD documentation in seconds — with support for Hindi and regional languages.
+          OPD documentation in seconds - with support for Hindi and regional languages.
         </p>
 
         {/* Steps */}
@@ -406,7 +406,7 @@ billing in under 90 seconds. Write less. Heal more.
               </div>
               <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
                 SwasthiQ Consumer is India's personal health record
-app — store all your lab reports, doctor prescriptions,
+app - store all your lab reports, doctor prescriptions,
 and health history in one secure place. Get AI-powered
 health insights, WhatsApp appointment reminders, and
 seamless access to your clinic's records, anytime.
@@ -456,7 +456,7 @@ seamless access to your clinic's records, anytime.
             </h2>
             <p className="text-lg text-muted-foreground mb-8">
               Whether you run a solo OPD, a multi-speciality clinic, or
-a hospital chain — Kaagazy offers flexible plans for every
+a hospital chain - Kaagazy offers flexible plans for every
 size of Indian healthcare practice. Talk to us to get a
 custom quote.
             </p>

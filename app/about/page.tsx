@@ -22,7 +22,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "About SwasthiQ — India's Healthcare Technology Platform",
+        alt: "About SwasthiQ - India's Healthcare Technology Platform",
       },
     ],
   },

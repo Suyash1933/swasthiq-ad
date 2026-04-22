@@ -23,7 +23,7 @@ export const CTASection = () => {
           </h2>
           <p className="text-lg text-navy-300 mb-10 max-w-2xl mx-auto reveal-fade-up delay-100">
             Join 500+ Indian clinics using Kaagazy EMR for paperless OPD
-            management, AI-powered clinical notes, and ABDM-compliant records —
+            management, AI-powered clinical notes, and ABDM-compliant records -
             set up in under 30 minutes.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 reveal-fade-up delay-200">

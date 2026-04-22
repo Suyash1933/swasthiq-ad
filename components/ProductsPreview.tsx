@@ -41,7 +41,7 @@ export const ProductsPreview = () => {
                 </div>
               </div>
               <p className="text-muted-foreground mb-6 leading-relaxed">
-                India's fastest OPD management software. Cloud-based EMR with AI scribe completes patient records, prescriptions, and clinic billing in under 90 seconds — fully ABDM and FHIR compliant.
+                India's fastest OPD management software. Cloud-based EMR with AI scribe completes patient records, prescriptions, and clinic billing in under 90 seconds - fully ABDM and FHIR compliant.
               </p>
               <div className="flex flex-wrap gap-2 mb-8">
                 {["OPD management ", "Clinic billing", "ABDM Compliant", "AI Scribe ", "90s charting"].map((tag) => (
@@ -75,7 +75,7 @@ export const ProductsPreview = () => {
                 </div>
               </div>
               <p className="text-muted-foreground mb-6 leading-relaxed">
-                India's first voice EMR for doctors. AI Scribe records your OPD consultation in Hindi, English, or regional languages and auto-generates SOAP notes, prescriptions, and clinical summaries instantly — no typing required.
+                India's first voice EMR for doctors. AI Scribe records your OPD consultation in Hindi, English, or regional languages and auto-generates SOAP notes, prescriptions, and clinical summaries instantly - no typing required.
               </p>
               <div className="flex flex-wrap gap-2 mb-8">
                 {["Voice EMR India · Hindi and regional languages", "SOAP notes", "Auto prescriptions", "AI clinical notes"].map((tag) => (

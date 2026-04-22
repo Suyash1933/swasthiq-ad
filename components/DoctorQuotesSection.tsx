@@ -22,7 +22,7 @@ const quotes = [
   },
   {
     quote:
-      "ABDM compliance was always confusing for us. SwasthiQ handled everything out of the box — ABHA linking, digital prescriptions, lab integrations. Setup took less than 30 minutes. Outstanding.",
+      "ABDM compliance was always confusing for us. SwasthiQ handled everything out of the box - ABHA linking, digital prescriptions, lab integrations. Setup took less than 30 minutes. Outstanding.",
     name: "Dr. Sunita Reddy",
     specialty: "Pediatrician",
     location: "Hyderabad, Telangana",
@@ -30,7 +30,7 @@ const quotes = [
   },
   {
     quote:
-      "I was skeptical about switching from paper. But Kaagazy is so intuitive that even my 60-year-old colleague adopted it in a week. The voice feature is remarkable — it works even in noisy clinic environments.",
+      "I was skeptical about switching from paper. But Kaagazy is so intuitive that even my 60-year-old colleague adopted it in a week. The voice feature is remarkable - it works even in noisy clinic environments.",
     name: "Dr. Rajesh Nair",
     specialty: "Cardiologist",
     location: "Kochi, Kerala",
@@ -101,7 +101,7 @@ export const DoctorQuotesSection = () => {
 
               {/* Author */}
               <figcaption className="flex items-center gap-3">
-                {/* Avatar placeholder — initials */}
+                {/* Avatar placeholder - initials */}
                 <div
                   className="w-10 h-10 rounded-full bg-accent/10 flex items-center justify-center text-accent font-semibold text-sm flex-shrink-0"
                   aria-hidden="true"

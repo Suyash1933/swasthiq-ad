@@ -27,14 +27,14 @@ export const metadata: Metadata = {
     title:
       "AI Scribe | Voice-to-Notes Medical Documentation for Indian Doctors | SwasthiQ",
     description:
-      "SwasthiQ's AI Scribe records consultations in Hindi and regional languages, auto-generates SOAP notes and prescriptions — no typing required.",
+      "SwasthiQ's AI Scribe records consultations in Hindi and regional languages, auto-generates SOAP notes and prescriptions - no typing required.",
     url: "https://www.swasthiq.in/ai-scribe",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "AI Scribe — Voice Medical Documentation by SwasthiQ",
+        alt: "AI Scribe - Voice Medical Documentation by SwasthiQ",
       },
     ],
   },
@@ -75,7 +75,7 @@ const breadcrumbSchema = {
 const productSchema = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  name: "SwasthiQ AI Scribe — Voice Medical Documentation",
+  name: "SwasthiQ AI Scribe - Voice Medical Documentation",
   applicationCategory: "HealthApplication",
   operatingSystem: "Web, iOS, Android",
   url: "https://www.swasthiq.in/ai-scribe",

@@ -98,7 +98,7 @@ export function AboutClient() {
               transition={{ delay: 0.1 }}
               className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-primary-foreground mb-6"
             >
-              About SwasthiQ — India&apos;s Connected Healthcare Company
+              About SwasthiQ - India&apos;s Connected Healthcare Company
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 20 }}

@@ -24,7 +24,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Contact SwasthiQ — Book a Demo",
+        alt: "Contact SwasthiQ - Book a Demo",
       },
     ],
   },

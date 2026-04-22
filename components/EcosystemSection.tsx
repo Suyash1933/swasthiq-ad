@@ -55,7 +55,7 @@ export const EcosystemSection = () => {
             All-In-One Clinic Management Software for Indian Doctors
           </h2>
           <p className="text-lg text-muted-foreground reveal-fade-up delay-200">
-            From OPD billing and AI clinical notes to lab integrations and insurance claims — SwasthiQ gives every Indian clinic a paperless, connected, ABDM-ready workflow.
+            From OPD billing and AI clinical notes to lab integrations and insurance claims - SwasthiQ gives every Indian clinic a paperless, connected, ABDM-ready workflow.
           </p>
         </div>
 

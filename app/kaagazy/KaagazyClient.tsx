@@ -87,7 +87,7 @@ const stats = [
 const benefits = [
   {
     title: "Save Time with Smart Workflows",
-    description: "Automate patient record-keeping, prescriptions, and billing — freeing up valuable time for what truly matters: patient care.",
+    description: "Automate patient record-keeping, prescriptions, and billing - freeing up valuable time for what truly matters: patient care.",
     tags: ["Reduce manual errors", "Streamline admin tasks"],
   },
   {
@@ -121,7 +121,7 @@ export function KaagazyClient() {
 
   return (
     <Layout>
-      {/* Hero Section — CSS animations for instant paint */}
+      {/* Hero Section - CSS animations for instant paint */}
       <section className="pt-16 pb-24 lg:pt-24 lg:pb-36 bg-hero relative overflow-hidden">
         <div className="absolute inset-0">
           <div className="absolute top-1/3 left-1/4 w-[500px] h-[500px] bg-teal-500/8 rounded-full blur-[100px]" />
@@ -131,7 +131,7 @@ export function KaagazyClient() {
         <div className="relative container mx-auto px-4 lg:px-8">
           <div className="max-w-4xl mx-auto text-center">
             <div className="flex justify-center mb-10 animate-fade-in-up">
-              <Image src="/kaagazy1.png" alt="Kaagazy — AI-Powered EMR by SwasthiQ" width={200} height={80} className="h-20 w-auto" />
+              <Image src="/kaagazy1.png" alt="Kaagazy - AI-Powered EMR by SwasthiQ" width={200} height={80} className="h-20 w-auto" />
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-7xl font-display font-bold text-primary-foreground mb-6 leading-tight animate-fade-in-up [animation-delay:100ms]">
               Healthcare at{" "}
@@ -294,7 +294,7 @@ export function KaagazyClient() {
               Why Indian Clinics Are Going Digital Now?
             </h3>
             <p className="text-navy-300 max-w-2xl mx-auto mb-10 reveal-fade-up delay-100">
-              India&apos;s healthcare landscape is evolving rapidly. The shift to digital is no longer optional — it&apos;s essential.
+              India&apos;s healthcare landscape is evolving rapidly. The shift to digital is no longer optional - it&apos;s essential.
             </p>
           </div>
           <div ref={whyNowGridRef} className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-4xl mx-auto stagger-children">

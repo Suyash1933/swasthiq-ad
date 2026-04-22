@@ -3,7 +3,7 @@ import dynamic from "next/dynamic";
 import { Layout } from "@/components/Layout";
 import { HeroSection } from "@/components/HeroSection";
 
-// Lazy-load below-the-fold sections — reduces initial JS bundle by ~60KB
+// Lazy-load below-the-fold sections - reduces initial JS bundle by ~60KB
 // These load after the hero is painted, improving TTI and FID
 const EcosystemSection = dynamic(() => import("@/components/EcosystemSection").then(m => ({ default: m.EcosystemSection })));
 const VisionSection = dynamic(() => import("@/components/VisionSection").then(m => ({ default: m.VisionSection })));
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title:
     "SwasthiQ | AI-Powered EMR & Clinic Management Software for Indian Doctors",
   description:
-    "India's fastest AI-powered EMR and clinic management platform. Kaagazy by SwasthiQ completes OPD documentation in 90 seconds — ABDM compliant, voice AI, digital prescriptions for Indian clinics.",
+    "India's fastest AI-powered EMR and clinic management platform. Kaagazy by SwasthiQ completes OPD documentation in 90 seconds - ABDM compliant, voice AI, digital prescriptions for Indian clinics.",
   alternates: {
     canonical: "https://www.swasthiq.in",
     languages: {
@@ -28,14 +28,14 @@ export const metadata: Metadata = {
     title:
       "SwasthiQ | AI-Powered EMR & Clinic Management Software for Indian Doctors",
     description:
-      "India's fastest AI-powered EMR and clinic management platform. Kaagazy by SwasthiQ completes OPD documentation in 90 seconds — ABDM compliant, voice AI, digital prescriptions.",
+      "India's fastest AI-powered EMR and clinic management platform. Kaagazy by SwasthiQ completes OPD documentation in 90 seconds - ABDM compliant, voice AI, digital prescriptions.",
     url: "https://www.swasthiq.in",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "SwasthiQ — India's AI-Powered Healthcare Platform",
+        alt: "SwasthiQ - India's AI-Powered Healthcare Platform",
       },
     ],
   },
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     title:
       "SwasthiQ | AI-Powered EMR & Clinic Management Software for Indian Doctors",
     description:
-      "India's fastest AI-powered EMR. OPD documentation in 90 seconds — ABDM compliant, voice AI, digital prescriptions.",
+      "India's fastest AI-powered EMR. OPD documentation in 90 seconds - ABDM compliant, voice AI, digital prescriptions.",
     images: ["/og-image.png"],
   },
 };
@@ -58,7 +58,7 @@ const faqSchema = {
       name: "What is SwasthiQ?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "SwasthiQ is India's connected healthcare ecosystem — an AI-powered clinic management platform that combines Kaagazy EMR, AI Scribe, and digital health infrastructure to help private clinics go paperless, reduce documentation time, and deliver ABDM-compliant care.",
+        text: "SwasthiQ is India's connected healthcare ecosystem - an AI-powered clinic management platform that combines Kaagazy EMR, AI Scribe, and digital health infrastructure to help private clinics go paperless, reduce documentation time, and deliver ABDM-compliant care.",
       },
     },
     {
@@ -66,7 +66,7 @@ const faqSchema = {
       name: "What is Kaagazy EMR?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Kaagazy is India's fastest AI-powered EMR (Electronic Medical Records) and clinic management software. It allows doctors to complete OPD documentation, generate digital prescriptions, and manage clinic billing in under 90 seconds — fully ABDM and FHIR compliant.",
+        text: "Kaagazy is India's fastest AI-powered EMR (Electronic Medical Records) and clinic management software. It allows doctors to complete OPD documentation, generate digital prescriptions, and manage clinic billing in under 90 seconds - fully ABDM and FHIR compliant.",
       },
     },
     {
@@ -82,7 +82,7 @@ const faqSchema = {
       name: "How does the AI Scribe work?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "SwasthiQ's AI Scribe uses voice recognition to record doctor-patient consultations in Hindi, English, or regional Indian languages. It automatically transcribes the conversation and generates structured SOAP notes, prescriptions, and clinical summaries — no typing required.",
+        text: "SwasthiQ's AI Scribe uses voice recognition to record doctor-patient consultations in Hindi, English, or regional Indian languages. It automatically transcribes the conversation and generates structured SOAP notes, prescriptions, and clinical summaries - no typing required.",
       },
     },
     {
@@ -98,7 +98,7 @@ const faqSchema = {
       name: "What types of clinics can use SwasthiQ?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "SwasthiQ is designed for India's 1.1 million+ private clinics — including general practitioners, specialists, multi-specialty clinics, and polyclinics. The platform adapts to any specialty with customizable templates and workflows.",
+        text: "SwasthiQ is designed for India's 1.1 million+ private clinics - including general practitioners, specialists, multi-specialty clinics, and polyclinics. The platform adapts to any specialty with customizable templates and workflows.",
       },
     },
     {
@@ -127,7 +127,7 @@ const websiteSchema = {
   name: "SwasthiQ",
   url: "https://www.swasthiq.in",
   description:
-    "India's AI-powered clinic management platform — Kaagazy EMR, AI Scribe, and digital health infrastructure for Indian doctors.",
+    "India's AI-powered clinic management platform - Kaagazy EMR, AI Scribe, and digital health infrastructure for Indian doctors.",
   potentialAction: {
     "@type": "SearchAction",
     target: {

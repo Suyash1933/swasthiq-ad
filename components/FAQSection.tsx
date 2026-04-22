@@ -10,32 +10,32 @@ const faqs = [
   {
     question: "What is SwasthiQ?",
     answer:
-      "SwasthiQ is India's connected healthcare ecosystem — an AI-powered clinic management platform that combines Kaagazy EMR, AI Scribe, and digital health infrastructure to help private clinics go paperless, reduce documentation time by 50%, and deliver ABDM-compliant care at scale.",
+      "SwasthiQ is India's connected healthcare ecosystem - an AI-powered clinic management platform that combines Kaagazy EMR, AI Scribe, and digital health infrastructure to help private clinics go paperless, reduce documentation time by 50%, and deliver ABDM-compliant care at scale.",
   },
   {
     question: "What is Kaagazy EMR?",
     answer:
-      "Kaagazy is India's fastest AI-powered EMR (Electronic Medical Records) and clinic management software. It allows doctors to complete OPD documentation, generate digital prescriptions, and manage clinic billing in under 90 seconds — fully ABDM and FHIR compliant.",
+      "Kaagazy is India's fastest AI-powered EMR (Electronic Medical Records) and clinic management software. It allows doctors to complete OPD documentation, generate digital prescriptions, and manage clinic billing in under 90 seconds - fully ABDM and FHIR compliant.",
   },
   {
     question: "Is SwasthiQ ABDM compliant?",
     answer:
-      "Yes. SwasthiQ and Kaagazy EMR are built natively for Indian healthcare standards with full ABDM (Ayushman Bharat Digital Mission) and FHIR compliance. This ensures patient data is interoperable across India's national health stack — including ABHA ID linking, PHR linking, and Health Records sharing.",
+      "Yes. SwasthiQ and Kaagazy EMR are built natively for Indian healthcare standards with full ABDM (Ayushman Bharat Digital Mission) and FHIR compliance. This ensures patient data is interoperable across India's national health stack - including ABHA ID linking, PHR linking, and Health Records sharing.",
   },
   {
     question: "How does the AI Scribe work?",
     answer:
-      "SwasthiQ's AI Scribe uses advanced voice recognition to record doctor-patient consultations in Hindi, English, or regional Indian languages. It automatically transcribes the conversation and generates structured SOAP notes, prescriptions, and clinical summaries — no typing required, saving 2-3 hours of documentation per day.",
+      "SwasthiQ's AI Scribe uses advanced voice recognition to record doctor-patient consultations in Hindi, English, or regional Indian languages. It automatically transcribes the conversation and generates structured SOAP notes, prescriptions, and clinical summaries - no typing required, saving 2-3 hours of documentation per day.",
   },
   {
     question: "How quickly can I set up SwasthiQ for my clinic?",
     answer:
-      "Most clinics are fully set up and running on SwasthiQ in under 30 minutes. Our onboarding team provides dedicated support and training to ensure a smooth transition from paper-based or legacy systems. No hardware installation required — it's fully cloud-based.",
+      "Most clinics are fully set up and running on SwasthiQ in under 30 minutes. Our onboarding team provides dedicated support and training to ensure a smooth transition from paper-based or legacy systems. No hardware installation required - it's fully cloud-based.",
   },
   {
     question: "What types of clinics can use SwasthiQ?",
     answer:
-      "SwasthiQ is designed for India's 1.1 million+ private clinics — including general practitioners, specialists, multi-specialty clinics, and polyclinics. The platform adapts to any specialty with customizable OPD templates, prescription formats, and billing workflows.",
+      "SwasthiQ is designed for India's 1.1 million+ private clinics - including general practitioners, specialists, multi-specialty clinics, and polyclinics. The platform adapts to any specialty with customizable OPD templates, prescription formats, and billing workflows.",
   },
   {
     question: "Does SwasthiQ support digital prescriptions?",
@@ -45,7 +45,7 @@ const faqs = [
   {
     question: "How can I book a demo of SwasthiQ?",
     answer:
-      "You can book a free, personalized demo by visiting our Contact page or clicking the 'Book a Demo' button above. Our team will schedule a walkthrough of Kaagazy EMR and AI Scribe tailored to your clinic's specific needs — at a time that works for you.",
+      "You can book a free, personalized demo by visiting our Contact page or clicking the 'Book a Demo' button above. Our team will schedule a walkthrough of Kaagazy EMR and AI Scribe tailored to your clinic's specific needs - at a time that works for you.",
   },
 ];
 

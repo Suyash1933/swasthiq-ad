@@ -86,7 +86,7 @@ export function AIScribeClient() {
                 AI-Powered Documentation
               </span>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-primary-foreground mb-6">
-                AI Scribe — Write Less.{" "}
+                AI Scribe - Write Less.{" "}
                 <span className="text-gradient-hero">Heal More.</span>
               </h1>
               <p className="text-lg text-navy-300 mb-8 leading-relaxed">
