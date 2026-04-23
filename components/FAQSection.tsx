@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useCallback } from "react";
-import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 import Link from "next/link";
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
@@ -96,10 +95,8 @@ export const FAQSection = () => {
                     <span className="font-display font-semibold text-foreground pr-4">
                       {faq.question}
                     </span>
-                    <motion.div
-                      animate={{ rotate: openIndex === index ? 180 : 0 }}
-                      transition={{ duration: 0.2 }}
-                      className="flex-shrink-0"
+                    <div
+                      className={`flex-shrink-0 transition-transform duration-200 ${openIndex === index ? "rotate-180" : ""}`}
                       aria-hidden="true"
                     >
                       <ChevronDown
@@ -110,25 +107,19 @@ export const FAQSection = () => {
                             : "text-muted-foreground"
                         }
                       />
-                    </motion.div>
+                    </div>
                   </button>
                 </dt>
-                <AnimatePresence initial={false}>
-                  {openIndex === index && (
-                    <motion.dd
-                      id={`faq-answer-${index}`}
-                      initial={{ maxHeight: 0, opacity: 0 }}
-                      animate={{ maxHeight: 300, opacity: 1 }}
-                      exit={{ maxHeight: 0, opacity: 0 }}
-                      transition={{ duration: 0.2, ease: "easeOut" }}
-                      className="overflow-hidden"
-                    >
-                      <p className="px-6 pb-5 text-muted-foreground leading-relaxed">
-                        {faq.answer}
-                      </p>
-                    </motion.dd>
-                  )}
-                </AnimatePresence>
+                <dd
+                  id={`faq-answer-${index}`}
+                  className={`overflow-hidden transition-[max-height,opacity] duration-200 ease-out ${
+                    openIndex === index ? "max-h-[300px] opacity-100" : "max-h-0 opacity-0"
+                  }`}
+                >
+                  <p className="px-6 pb-5 text-muted-foreground leading-relaxed">
+                    {faq.answer}
+                  </p>
+                </dd>
               </div>
             ))}
           </dl>

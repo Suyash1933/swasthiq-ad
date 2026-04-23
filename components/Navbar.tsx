@@ -4,7 +4,6 @@ import { useState, useCallback } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
@@ -96,48 +95,42 @@ export const Navbar = () => {
         </div>
       </div>
 
-      {/* Mobile Menu */}
-      <AnimatePresence>
-        {isOpen && (
-          <motion.div
-            id="mobile-menu"
-            initial={{ opacity: 0, maxHeight: 0 }}
-            animate={{ opacity: 1, maxHeight: 400 }}
-            exit={{ opacity: 0, maxHeight: 0 }}
-            transition={{ duration: 0.2, ease: "easeOut" }}
-            className="lg:hidden bg-white border-b border-border overflow-hidden"
-          >
-            <div className="container mx-auto px-6 py-4 space-y-1">
-              {navLinks.map((link) => (
-                <Link
-                  key={link.path}
-                  href={link.path}
-                  onClick={closeMenu}
-                  aria-current={isActive(link.path) ? "page" : undefined}
-                  className={`block px-4 py-3 rounded-lg text-xs font-semibold tracking-widest transition-colors ${
-                    isActive(link.path)
-                      ? "text-navy-700 bg-accent/10"
-                      : "text-muted-foreground hover:text-navy-700 hover:bg-secondary"
-                  }`}
-                >
-                  {link.name}
-                </Link>
-              ))}
-              <div className="pt-4 border-t border-border mt-4">
-                <Link
-                  href="/contact"
-                  onClick={closeMenu}
-                  aria-label="Book a free demo of SwasthiQ"
-                >
-                  <Button className="w-full bg-accent hover:bg-accent/90 text-white font-semibold text-xs tracking-widest rounded-full">
-                    REQUEST DEMO
-                  </Button>
-                </Link>
-              </div>
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {/* Mobile Menu - CSS transition, no framer-motion */}
+      <div
+        id="mobile-menu"
+        className={`lg:hidden bg-white border-b border-border overflow-hidden transition-[max-height,opacity] duration-200 ease-out ${
+          isOpen ? "max-h-[400px] opacity-100" : "max-h-0 opacity-0"
+        }`}
+      >
+        <div className="container mx-auto px-6 py-4 space-y-1">
+          {navLinks.map((link) => (
+            <Link
+              key={link.path}
+              href={link.path}
+              onClick={closeMenu}
+              aria-current={isActive(link.path) ? "page" : undefined}
+              className={`block px-4 py-3 rounded-lg text-xs font-semibold tracking-widest transition-colors ${
+                isActive(link.path)
+                  ? "text-navy-700 bg-accent/10"
+                  : "text-muted-foreground hover:text-navy-700 hover:bg-secondary"
+              }`}
+            >
+              {link.name}
+            </Link>
+          ))}
+          <div className="pt-4 border-t border-border mt-4">
+            <Link
+              href="/contact"
+              onClick={closeMenu}
+              aria-label="Book a free demo of SwasthiQ"
+            >
+              <Button className="w-full bg-accent hover:bg-accent/90 text-white font-semibold text-xs tracking-widest rounded-full">
+                REQUEST DEMO
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </div>
     </nav>
   );
 };

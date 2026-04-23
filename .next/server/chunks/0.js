@@ -1,1 +1,0 @@
-"use strict";exports.id=0,exports.ids=[0],exports.modules={3e3:(e,s,i)=>{i.r(s),i.d(s,{VisionSection:()=>t});let t=(0,i(8570).createProxy)(String.raw`C:\Users\mishr\OneDrive\Documents\swasthiq-website\components\VisionSection.tsx#VisionSection`)}};
