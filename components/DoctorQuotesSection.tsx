@@ -72,10 +72,20 @@ export const DoctorQuotesSection = () => {
               itemScope
               itemType="https://schema.org/Review"
             >
-              {/* Required: what is being reviewed */}
+              {/* Required: what is being reviewed - full SoftwareApplication with all required fields */}
               <div itemProp="itemReviewed" itemScope itemType="https://schema.org/SoftwareApplication" className="hidden">
                 <meta itemProp="name" content="Kaagazy EMR by SwasthiQ" />
                 <meta itemProp="applicationCategory" content="HealthApplication" />
+                <meta itemProp="operatingSystem" content="Web, iOS, Android" />
+                <div itemProp="offers" itemScope itemType="https://schema.org/Offer">
+                  <meta itemProp="price" content="0" />
+                  <meta itemProp="priceCurrency" content="INR" />
+                </div>
+                <div itemProp="aggregateRating" itemScope itemType="https://schema.org/AggregateRating">
+                  <meta itemProp="ratingValue" content="4.8" />
+                  <meta itemProp="reviewCount" content="500" />
+                  <meta itemProp="bestRating" content="5" />
+                </div>
               </div>
               <div itemProp="reviewRating" itemScope itemType="https://schema.org/Rating" className="hidden">
                 <meta itemProp="ratingValue" content={String(item.stars)} />

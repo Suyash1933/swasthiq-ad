@@ -1,12 +1,12 @@
 {
   "/_not-found/page": "app/_not-found/page.js",
-  "/robots.txt/route": "app/robots.txt/route.js",
   "/sitemap.xml/route": "app/sitemap.xml/route.js",
-  "/about/page": "app/about/page.js",
-  "/ai-scribe/page": "app/ai-scribe/page.js",
-  "/kaagazy/page": "app/kaagazy/page.js",
-  "/company/policies/employee-leave/page": "app/company/policies/employee-leave/page.js",
+  "/robots.txt/route": "app/robots.txt/route.js",
   "/contact/page": "app/contact/page.js",
+  "/about/page": "app/about/page.js",
+  "/products/page": "app/products/page.js",
+  "/ai-scribe/page": "app/ai-scribe/page.js",
+  "/company/policies/employee-leave/page": "app/company/policies/employee-leave/page.js",
   "/page": "app/page.js",
-  "/products/page": "app/products/page.js"
+  "/kaagazy/page": "app/kaagazy/page.js"
 }

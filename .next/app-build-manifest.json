@@ -23,41 +23,6 @@
       "static/css/e813a3e3a161cbd0.css",
       "static/chunks/app/layout-a3e5758151a31393.js"
     ],
-    "/about/page": [
-      "static/chunks/webpack-c81f7fd28659d64f.js",
-      "static/chunks/fd9d1056-6922f449a204c2cc.js",
-      "static/chunks/117-6c4d5da585014471.js",
-      "static/chunks/main-app-d1dcfef78bc2f6c9.js",
-      "static/chunks/983-116d600ffb322b83.js",
-      "static/chunks/248-00d7500f8a1ab987.js",
-      "static/chunks/app/about/page-b68371803079ba9f.js"
-    ],
-    "/ai-scribe/page": [
-      "static/chunks/webpack-c81f7fd28659d64f.js",
-      "static/chunks/fd9d1056-6922f449a204c2cc.js",
-      "static/chunks/117-6c4d5da585014471.js",
-      "static/chunks/main-app-d1dcfef78bc2f6c9.js",
-      "static/chunks/983-116d600ffb322b83.js",
-      "static/chunks/248-00d7500f8a1ab987.js",
-      "static/chunks/app/ai-scribe/page-c8a4225b7c7058c8.js"
-    ],
-    "/kaagazy/page": [
-      "static/chunks/webpack-c81f7fd28659d64f.js",
-      "static/chunks/fd9d1056-6922f449a204c2cc.js",
-      "static/chunks/117-6c4d5da585014471.js",
-      "static/chunks/main-app-d1dcfef78bc2f6c9.js",
-      "static/chunks/983-116d600ffb322b83.js",
-      "static/chunks/248-00d7500f8a1ab987.js",
-      "static/chunks/app/kaagazy/page-006c6b8d0718c4db.js"
-    ],
-    "/company/policies/employee-leave/page": [
-      "static/chunks/webpack-c81f7fd28659d64f.js",
-      "static/chunks/fd9d1056-6922f449a204c2cc.js",
-      "static/chunks/117-6c4d5da585014471.js",
-      "static/chunks/main-app-d1dcfef78bc2f6c9.js",
-      "static/chunks/983-116d600ffb322b83.js",
-      "static/chunks/app/company/policies/employee-leave/page-63ef87b08401927c.js"
-    ],
     "/contact/page": [
       "static/chunks/webpack-c81f7fd28659d64f.js",
       "static/chunks/fd9d1056-6922f449a204c2cc.js",
@@ -68,14 +33,14 @@
       "static/chunks/248-00d7500f8a1ab987.js",
       "static/chunks/app/contact/page-b33cb7802a78fb14.js"
     ],
-    "/page": [
+    "/about/page": [
       "static/chunks/webpack-c81f7fd28659d64f.js",
       "static/chunks/fd9d1056-6922f449a204c2cc.js",
       "static/chunks/117-6c4d5da585014471.js",
       "static/chunks/main-app-d1dcfef78bc2f6c9.js",
       "static/chunks/983-116d600ffb322b83.js",
       "static/chunks/248-00d7500f8a1ab987.js",
-      "static/chunks/app/page-758cfca4765e501c.js"
+      "static/chunks/app/about/page-b68371803079ba9f.js"
     ],
     "/products/page": [
       "static/chunks/webpack-c81f7fd28659d64f.js",
@@ -85,6 +50,41 @@
       "static/chunks/983-116d600ffb322b83.js",
       "static/chunks/248-00d7500f8a1ab987.js",
       "static/chunks/app/products/page-b96199eec21ec8e0.js"
+    ],
+    "/ai-scribe/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-6922f449a204c2cc.js",
+      "static/chunks/117-6c4d5da585014471.js",
+      "static/chunks/main-app-d1dcfef78bc2f6c9.js",
+      "static/chunks/983-116d600ffb322b83.js",
+      "static/chunks/248-00d7500f8a1ab987.js",
+      "static/chunks/app/ai-scribe/page-c8a4225b7c7058c8.js"
+    ],
+    "/company/policies/employee-leave/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-6922f449a204c2cc.js",
+      "static/chunks/117-6c4d5da585014471.js",
+      "static/chunks/main-app-d1dcfef78bc2f6c9.js",
+      "static/chunks/983-116d600ffb322b83.js",
+      "static/chunks/app/company/policies/employee-leave/page-63ef87b08401927c.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-6922f449a204c2cc.js",
+      "static/chunks/117-6c4d5da585014471.js",
+      "static/chunks/main-app-d1dcfef78bc2f6c9.js",
+      "static/chunks/983-116d600ffb322b83.js",
+      "static/chunks/248-00d7500f8a1ab987.js",
+      "static/chunks/app/page-feb60c9e0b609206.js"
+    ],
+    "/kaagazy/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-6922f449a204c2cc.js",
+      "static/chunks/117-6c4d5da585014471.js",
+      "static/chunks/main-app-d1dcfef78bc2f6c9.js",
+      "static/chunks/983-116d600ffb322b83.js",
+      "static/chunks/248-00d7500f8a1ab987.js",
+      "static/chunks/app/kaagazy/page-006c6b8d0718c4db.js"
     ]
   }
 }
