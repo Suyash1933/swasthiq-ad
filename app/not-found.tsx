@@ -14,6 +14,12 @@ export default function NotFound() {
             Sorry, the page you are looking for does not exist or may have been moved.
             Let us help you find what you need.
           </p>
+          <p className="text-muted-foreground mb-2">Here are some popular pages that might help:</p>
+          <ul className="mt-4 mb-6 text-sm text-muted-foreground space-y-2 text-left max-w-md mx-auto">
+            <li><strong className="text-white">Home</strong> — Explore our AI-powered EMR platform</li>
+            <li><strong className="text-white">Products</strong> — See all SwasthiQ healthcare products</li>
+            <li><strong className="text-white">Contact</strong> — Get in touch or book a free demo</li>
+          </ul>
           <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <Link
               href="/"

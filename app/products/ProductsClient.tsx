@@ -310,9 +310,12 @@ billing in under 90 seconds. Write less. Heal more.
             ref={statsRef}
             className="bg-navy-50 rounded-3xl p-8 lg:p-12 reveal-blur"
           >
-            <h2 className="text-2xl font-display font-bold text-foreground mb-8 text-center">
+            <h2 className="text-2xl font-display font-bold text-foreground mb-4 text-center">
               Why Indian Clinics Are Going Digital Now?
             </h2>
+            <p className="text-muted-foreground text-center mb-8 max-w-2xl mx-auto">
+              India's healthcare digitization is accelerating rapidly. Government mandates like ABDM, rising patient expectations, and affordable cloud technology are driving clinics of all sizes to adopt modern EMR systems.
+            </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 stagger-children">
               {[
                 { value: "$1.13B", label: "ndia's EMR software market by 2030 (backed, stable ecosystem)" },

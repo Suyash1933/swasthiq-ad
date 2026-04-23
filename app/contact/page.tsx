@@ -8,10 +8,6 @@ export const metadata: Metadata = {
     "Book a free demo of Kaagazy EMR and AI Scribe. Go paperless in 30 minutes with SwasthiQ.",
   alternates: {
     canonical: "https://www.swasthiq.in/contact",
-    languages: {
-      "en-IN": "https://www.swasthiq.in/contact",
-      "x-default": "https://www.swasthiq.in/contact",
-    },
   },
   openGraph: {
     title:

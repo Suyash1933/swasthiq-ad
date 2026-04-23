@@ -19,10 +19,6 @@ export const metadata: Metadata = {
     "India's fastest AI-powered EMR. Kaagazy completes OPD notes in 90 seconds with voice AI and digital prescriptions.",
   alternates: {
     canonical: "https://www.swasthiq.in",
-    languages: {
-      "en-IN": "https://www.swasthiq.in",
-      "x-default": "https://www.swasthiq.in",
-    },
   },
   openGraph: {
     title:

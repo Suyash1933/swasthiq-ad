@@ -63,10 +63,6 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: "/",
-    languages: {
-      "en-IN": "/",
-      "x-default": "/",
-    },
   },
   icons: {
     icon: [

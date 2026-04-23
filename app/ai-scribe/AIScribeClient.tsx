@@ -46,22 +46,22 @@ const workflow = [
   {
     step: "01",
     title: "Record Consultation",
-    description: "Tap to start recording. Speak naturally with your patient.",
+    description: "Tap to start recording. Speak naturally with your patient in Hindi, English, or regional languages.",
   },
   {
     step: "02",
     title: "AI Processing",
-    description: "Our AI transcribes and extracts clinical information in real-time.",
+    description: "Our AI transcribes and extracts clinical information in real-time, identifying symptoms, diagnoses, and medications.",
   },
   {
     step: "03",
     title: "Review & Approve",
-    description: "Quick review of generated notes, prescriptions, and recommendations.",
+    description: "Quick review of generated SOAP notes, prescriptions, and recommendations before saving.",
   },
   {
     step: "04",
     title: "Done",
-    description: "Complete documentation saved and synced automatically.",
+    description: "Complete documentation saved, synced automatically, and linked to the patient's health record.",
   },
 ];
 

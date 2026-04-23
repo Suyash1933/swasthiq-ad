@@ -18,10 +18,6 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: "https://www.swasthiq.in/kaagazy",
-    languages: {
-      "en-IN": "https://www.swasthiq.in/kaagazy",
-      "x-default": "https://www.swasthiq.in/kaagazy",
-    },
   },
   openGraph: {
     title:

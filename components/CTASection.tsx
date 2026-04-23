@@ -21,6 +21,7 @@ export const CTASection = () => {
             management, AI-powered clinical notes, and ABDM-compliant records -
             set up in under 30 minutes.
           </p>
+          <p className="text-sm text-navy-400 mb-6">Trusted by doctors across Rajasthan, Maharashtra, Telangana, Kerala, and more.</p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 reveal-fade-up delay-200">
             <a
               href="/kaagazy"

@@ -18,10 +18,6 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: "https://www.swasthiq.in/ai-scribe",
-    languages: {
-      "en-IN": "https://www.swasthiq.in/ai-scribe",
-      "x-default": "https://www.swasthiq.in/ai-scribe",
-    },
   },
   openGraph: {
     title:

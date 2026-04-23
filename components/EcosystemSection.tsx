@@ -57,6 +57,7 @@ export const EcosystemSection = () => {
           <p className="text-lg text-muted-foreground reveal-fade-up delay-200">
             From OPD billing and AI clinical notes to lab integrations and insurance claims - SwasthiQ gives every Indian clinic a paperless, connected, ABDM-ready workflow.
           </p>
+          <p className="text-muted-foreground mt-2 reveal-fade-up delay-300">Trusted by 500+ clinics across India with 4.8/5 average rating.</p>
         </div>
 
         {/* Grid */}

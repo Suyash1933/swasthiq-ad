@@ -7,7 +7,6 @@ export const metadata: Metadata = {
     "Explore SwasthiQ's healthcare products - Kaagazy AI-powered EMR and the SwasthiQ Consumer health platform.",
   alternates: {
     canonical: "https://www.swasthiq.in/products",
-    languages: { "en-IN": "https://www.swasthiq.in/products", "x-default": "https://www.swasthiq.in/products" },
   },
   openGraph: {
     title: "Products | SwasthiQ",

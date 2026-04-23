@@ -7,10 +7,6 @@ export const metadata: Metadata = {
     "Comprehensive employee leave policy for Kaagazy Technologies Pvt Ltd, covering leave types, entitlements, holidays, and approval processes.",
   alternates: {
     canonical: "https://www.swasthiq.in/company/policies/employee-leave",
-    languages: {
-      "en-IN": "https://www.swasthiq.in/company/policies/employee-leave",
-      "x-default": "https://www.swasthiq.in/company/policies/employee-leave",
-    },
   },
   openGraph: {
     title: "Employee Leave Policy | SwasthiQ",

@@ -7,10 +7,6 @@ export const metadata: Metadata = {
     "SwasthiQ is building India's connected healthcare ecosystem with AI-powered EMR and digital health tools.",
   alternates: {
     canonical: "https://www.swasthiq.in/about",
-    languages: {
-      "en-IN": "https://www.swasthiq.in/about",
-      "x-default": "https://www.swasthiq.in/about",
-    },
   },
   openGraph: {
     title: "About SwasthiQ | India's Healthcare Company",

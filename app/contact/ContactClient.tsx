@@ -170,6 +170,7 @@ export function ContactClient() {
               <h2 className="text-3xl font-display font-bold text-foreground mb-8">
                 Request a Demo
               </h2>
+              <p className="text-muted-foreground mb-6">Fill out the form below and our team will schedule a personalized walkthrough of Kaagazy EMR and AI Scribe for your clinic. Most demos take 15-20 minutes and we typically respond within 24 hours.</p>
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-2">
@@ -321,6 +322,7 @@ export function ContactClient() {
               <h2 className="text-3xl font-display font-bold text-foreground mb-8">
                 Get in Touch
               </h2>
+              <p className="text-muted-foreground mb-6">Whether you have questions about our products, need technical support, or want to explore partnership opportunities, we are here to help. Reach out through any of the channels below.</p>
               <div className="space-y-8">
                 <div className="bg-card rounded-2xl border border-border p-4 sm:p-6">
                   <div className="flex items-center gap-4 mb-4">
@@ -356,6 +358,7 @@ export function ContactClient() {
 
                 <div className="bg-card rounded-2xl border border-border p-4 sm:p-6">
                   <h3 className="font-semibold text-foreground mb-2">Founders</h3>
+                  <p className="text-muted-foreground text-sm mb-3">Reach out directly to our founding team for strategic partnerships or enterprise inquiries.</p>
                   <div className="space-y-3 text-sm">
                     <div className="flex items-center justify-between">
                       <span className="text-muted-foreground">Siddharth Sharma</span>

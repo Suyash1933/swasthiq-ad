@@ -103,9 +103,9 @@ const benefits = [
 ];
 
 const whyNowCards = [
-  { icon: Zap, title: "Speed", text: "Complete consultations 2.5x faster with AI-powered workflows" },
-  { icon: Shield, title: "Compliance", text: "ABDM-ready, HIPAA-compliant, and built for Indian healthcare standards" },
-  { icon: Globe, title: "Connectivity", text: "Offline-first design that works anywhere, syncs when connected" },
+  { icon: Zap, title: "Speed", text: "Complete consultations 2.5x faster with AI-powered workflows. Reduce documentation time from hours to seconds." },
+  { icon: Shield, title: "Compliance", text: "ABDM-ready, HIPAA-compliant, and built for Indian healthcare standards. Full FHIR compliance out of the box." },
+  { icon: Globe, title: "Connectivity", text: "Offline-first design that works anywhere in India, syncs automatically when connected. No internet dependency." },
 ];
 
 export function KaagazyClient() {
