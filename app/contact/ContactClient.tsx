@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useCallback } from "react";
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 import { Layout } from "@/components/Layout";
 import { Mail, Send, Linkedin, Instagram, Facebook, Twitter, Youtube } from "lucide-react";
@@ -74,13 +74,16 @@ export function ContactClient() {
 
   const gridRef = useScrollReveal();
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+  const handleChange = useCallback((e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
-    if (errors[name as keyof ContactFormData]) {
-      setErrors((prev) => ({ ...prev, [name]: undefined }));
-    }
-  };
+  }, []);
+
+  // Clear errors on focus instead of every keystroke - avoids double setState
+  const handleFocus = useCallback((e: React.FocusEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    const name = e.target.name as keyof ContactFormData;
+    setErrors((prev) => prev[name] ? { ...prev, [name]: undefined } : prev);
+  }, []);
 
   const validateForm = (): boolean => {
     const result = contactSchema.safeParse(formData);
@@ -176,6 +179,7 @@ export function ContactClient() {
                       name="firstName"
                       value={formData.firstName}
                       onChange={handleChange}
+                    onFocus={handleFocus}
                       placeholder="Pooja"
                       maxLength={50}
                       className={errors.firstName ? "border-destructive" : ""}
@@ -193,6 +197,7 @@ export function ContactClient() {
                       name="lastName"
                       value={formData.lastName}
                       onChange={handleChange}
+                    onFocus={handleFocus}
                       placeholder="Sharma"
                       maxLength={50}
                       className={errors.lastName ? "border-destructive" : ""}
@@ -212,6 +217,7 @@ export function ContactClient() {
                     type="email"
                     value={formData.email}
                     onChange={handleChange}
+                    onFocus={handleFocus}
                     placeholder="Pooja@example.com"
                     maxLength={100}
                     className={errors.email ? "border-destructive" : ""}
@@ -230,6 +236,7 @@ export function ContactClient() {
                     type="tel"
                     value={formData.phone}
                     onChange={handleChange}
+                    onFocus={handleFocus}
                     placeholder="+91 98765 43210"
                     maxLength={20}
                     className={errors.phone ? "border-destructive" : ""}
@@ -247,6 +254,7 @@ export function ContactClient() {
                     name="clinicName"
                     value={formData.clinicName}
                     onChange={handleChange}
+                    onFocus={handleFocus}
                     placeholder="Your Clinic Name"
                     maxLength={100}
                     className={errors.clinicName ? "border-destructive" : ""}
@@ -264,6 +272,7 @@ export function ContactClient() {
                     name="message"
                     value={formData.message}
                     onChange={handleChange}
+                    onFocus={handleFocus}
                     placeholder="Tell us about your needs..."
                     rows={5}
                     maxLength={1000}

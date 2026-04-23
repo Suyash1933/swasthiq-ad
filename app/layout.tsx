@@ -1,16 +1,14 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { QueryClientWrapper } from "@/components/QueryClientWrapper";
-import { TooltipProvider } from "@/components/ui/tooltip";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.swasthiq.in"),
   title: {
-    default: "SwasthiQ | AI-Powered EMR & Clinic Management Software for India",
+    default: "SwasthiQ | AI-Powered EMR for Indian Clinics",
     template: "%s | SwasthiQ",
   },
   description:
-    "SwasthiQ is India's AI-powered clinic management platform. Kaagazy EMR completes OPD documentation in 90 seconds - ABDM compliant, voice AI, digital prescriptions for 1.1M+ private clinics.",
+    "India's AI-powered EMR platform. Kaagazy completes OPD documentation in 90 seconds. ABDM compliant, voice AI enabled.",
   keywords: [
     "clinic management software India",
     "EMR software India",
@@ -41,9 +39,9 @@ export const metadata: Metadata = {
     siteName: "SwasthiQ",
     locale: "en_IN",
     type: "website",
-    title: "SwasthiQ | AI-Powered EMR & Clinic Management Software for India",
+    title: "SwasthiQ | AI-Powered EMR for Indian Clinics",
     description:
-      "India's AI-powered clinic management platform. Kaagazy EMR completes OPD documentation in 90 seconds - ABDM compliant, voice AI, digital prescriptions.",
+      "India's AI-powered EMR platform. Kaagazy completes OPD documentation in 90 seconds. ABDM compliant, voice AI enabled.",
     url: "https://www.swasthiq.in",
     images: [
       {
@@ -58,7 +56,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@swasthiq",
     creator: "@swasthiq",
-    title: "SwasthiQ | AI-Powered EMR & Clinic Management Software for India",
+    title: "SwasthiQ | AI-Powered EMR for Indian Clinics",
     description:
       "India's AI-powered clinic management platform. Kaagazy EMR completes OPD documentation in 90 seconds - ABDM compliant.",
     images: ["/og-image.png"],
@@ -126,6 +124,8 @@ const softwareApplicationSchema = {
     "Kaagazy is India's fastest AI-powered EMR and clinic management software. Complete OPD documentation in 90 seconds with voice AI, digital prescriptions, and ABDM-compliant records.",
   offers: {
     "@type": "Offer",
+    price: "0",
+    priceValidUntil: "2027-12-31",
     priceCurrency: "INR",
     availability: "https://schema.org/InStock",
   },
@@ -145,9 +145,9 @@ const softwareApplicationSchema = {
   ],
   aggregateRating: {
     "@type": "AggregateRating",
-    ratingValue: "4.8",
-    reviewCount: "500",
-    bestRating: "5",
+    ratingValue: 4.8,
+    reviewCount: 500,
+    bestRating: 5,
   },
 };
 
@@ -169,25 +169,16 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
           rel="stylesheet"
         />
-        {/* Organization Schema */}
+        {/* Combined JSON-LD schemas */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(organizationSchema),
-          }}
-        />
-        {/* SoftwareApplication Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(softwareApplicationSchema),
+            __html: JSON.stringify([organizationSchema, softwareApplicationSchema]),
           }}
         />
       </head>
       <body>
-        <QueryClientWrapper>
-          <TooltipProvider>{children}</TooltipProvider>
-        </QueryClientWrapper>
+        {children}
       </body>
     </html>
   );

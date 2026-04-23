@@ -3,9 +3,9 @@ import { ContactClient } from "./ContactClient";
 
 export const metadata: Metadata = {
   title:
-    "Contact SwasthiQ | Book a Free Demo of Kaagazy EMR for Your Clinic",
+    "Contact SwasthiQ | Book a Free EMR Demo",
   description:
-    "Book a free demo of SwasthiQ's Kaagazy EMR and AI Scribe for your clinic. Get in touch for partnerships, support, or to learn how to go paperless in 30 minutes.",
+    "Book a free demo of Kaagazy EMR and AI Scribe. Go paperless in 30 minutes with SwasthiQ.",
   alternates: {
     canonical: "https://www.swasthiq.in/contact",
     languages: {
@@ -15,9 +15,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "Contact SwasthiQ | Book a Free Demo of Kaagazy EMR for Your Clinic",
+      "Contact SwasthiQ | Book a Free EMR Demo",
     description:
-      "Book a free demo of SwasthiQ's Kaagazy EMR and AI Scribe. Get in touch for partnerships, support, or to learn how to go paperless in 30 minutes.",
+      "Book a free demo of Kaagazy EMR and AI Scribe. Go paperless in 30 minutes with SwasthiQ.",
     url: "https://www.swasthiq.in/contact",
     images: [
       {
@@ -30,9 +30,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     title:
-      "Contact SwasthiQ | Book a Free Demo of Kaagazy EMR for Your Clinic",
+      "Contact SwasthiQ | Book a Free EMR Demo",
     description:
-      "Book a free demo of SwasthiQ's Kaagazy EMR and AI Scribe. Get in touch for partnerships or support.",
+      "Book a free demo of Kaagazy EMR and AI Scribe. Go paperless in 30 minutes with SwasthiQ.",
     images: ["/og-image.png"],
   },
 };

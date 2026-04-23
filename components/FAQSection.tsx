@@ -117,10 +117,10 @@ export const FAQSection = () => {
                   {openIndex === index && (
                     <motion.dd
                       id={`faq-answer-${index}`}
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: "auto", opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.25, ease: "easeInOut" }}
+                      initial={{ maxHeight: 0, opacity: 0 }}
+                      animate={{ maxHeight: 300, opacity: 1 }}
+                      exit={{ maxHeight: 0, opacity: 0 }}
+                      transition={{ duration: 0.2, ease: "easeOut" }}
                       className="overflow-hidden"
                     >
                       <p className="px-6 pb-5 text-muted-foreground leading-relaxed">

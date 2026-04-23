@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { AboutClient } from "./AboutClient";
 
 export const metadata: Metadata = {
-  title: "About SwasthiQ | Building India's Connected Healthcare Ecosystem",
+  title: "About SwasthiQ | India's Healthcare Company",
   description:
-    "Learn how SwasthiQ is transforming Indian healthcare with AI-powered EMR, clinic management software, and digital health infrastructure for 1.1M+ private clinics.",
+    "SwasthiQ is building India's connected healthcare ecosystem with AI-powered EMR and digital health tools.",
   alternates: {
     canonical: "https://www.swasthiq.in/about",
     languages: {
@@ -13,9 +13,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "About SwasthiQ | Building India's Connected Healthcare Ecosystem",
+    title: "About SwasthiQ | India's Healthcare Company",
     description:
-      "Learn how SwasthiQ is transforming Indian healthcare with AI-powered EMR, clinic management software, and digital health infrastructure for 1.1M+ private clinics.",
+      "SwasthiQ is building India's connected healthcare ecosystem with AI-powered EMR and digital health tools.",
     url: "https://www.swasthiq.in/about",
     images: [
       {
@@ -27,9 +27,9 @@ export const metadata: Metadata = {
     ],
   },
   twitter: {
-    title: "About SwasthiQ | Building India's Connected Healthcare Ecosystem",
+    title: "About SwasthiQ | India's Healthcare Company",
     description:
-      "Learn how SwasthiQ is transforming Indian healthcare with AI-powered EMR, clinic management software, and digital health infrastructure.",
+      "SwasthiQ is building India's connected healthcare ecosystem with AI-powered EMR and digital health tools.",
     images: ["/og-image.png"],
   },
 };

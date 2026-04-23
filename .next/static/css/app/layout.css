@@ -1064,9 +1064,6 @@ h1, h2, h3, h4, h5, h6 {
 .h-\[300px\] {
   height: 300px;
 }
-.h-\[800px\] {
-  height: 800px;
-}
 .h-\[var\(--radix-navigation-menu-viewport-height\)\] {
   height: var(--radix-navigation-menu-viewport-height);
 }
@@ -1096,6 +1093,9 @@ h1, h2, h3, h4, h5, h6 {
 }
 .min-h-0 {
   min-height: 0px;
+}
+.min-h-\[70vh\] {
+  min-height: 70vh;
 }
 .min-h-\[80px\] {
   min-height: 80px;
@@ -1195,9 +1195,6 @@ h1, h2, h3, h4, h5, h6 {
 }
 .w-\[80\%\] {
   width: 80%;
-}
-.w-\[800px\] {
-  width: 800px;
 }
 .w-auto {
   width: auto;
@@ -1641,6 +1638,9 @@ h1, h2, h3, h4, h5, h6 {
 .border-transparent {
   border-color: transparent;
 }
+.border-white\/20 {
+  border-color: rgb(255 255 255 / 0.2);
+}
 .border-l-transparent {
   border-left-color: transparent;
 }
@@ -1754,9 +1754,6 @@ h1, h2, h3, h4, h5, h6 {
   --tw-bg-opacity: 1;
   background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
 }
-.bg-\[linear-gradient\(to_right\2c rgba\(255\2c 255\2c 255\2c 0\.02\)_1px\2c transparent_1px\)\2c linear-gradient\(to_bottom\2c rgba\(255\2c 255\2c 255\2c 0\.02\)_1px\2c transparent_1px\)\] {
-  background-image: linear-gradient(to right,rgba(255,255,255,0.02) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,0.02) 1px,transparent 1px);
-}
 .bg-gradient-to-br {
   background-image: linear-gradient(to bottom right, var(--tw-gradient-stops));
 }
@@ -1778,11 +1775,6 @@ h1, h2, h3, h4, h5, h6 {
   --tw-gradient-to: hsl(var(--teal-500) / 0) var(--tw-gradient-to-position);
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
 }
-.from-teal-500\/5 {
-  --tw-gradient-from: hsl(var(--teal-500) / 0.05) var(--tw-gradient-from-position);
-  --tw-gradient-to: hsl(var(--teal-500) / 0) var(--tw-gradient-to-position);
-  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
-}
 .to-navy-100 {
   --tw-gradient-to: hsl(var(--navy-100)) var(--tw-gradient-to-position);
 }
@@ -1791,9 +1783,6 @@ h1, h2, h3, h4, h5, h6 {
 }
 .to-transparent {
   --tw-gradient-to: transparent var(--tw-gradient-to-position);
-}
-.bg-\[size\:4rem_4rem\] {
-  background-size: 4rem 4rem;
 }
 .fill-amber-400 {
   fill: #fbbf24;
@@ -1895,6 +1884,10 @@ h1, h2, h3, h4, h5, h6 {
 .py-20 {
   padding-top: 5rem;
   padding-bottom: 5rem;
+}
+.py-24 {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
 }
 .py-3 {
   padding-top: 0.75rem;
@@ -2013,6 +2006,10 @@ h1, h2, h3, h4, h5, h6 {
 .text-4xl {
   font-size: 2.25rem;
   line-height: 2.5rem;
+}
+.text-6xl {
+  font-size: 3.75rem;
+  line-height: 1;
 }
 .text-\[0\.8rem\] {
   font-size: 0.8rem;
@@ -2262,6 +2259,10 @@ h1, h2, h3, h4, h5, h6 {
 .ring-offset-background {
   --tw-ring-offset-color: hsl(var(--background));
 }
+.blur {
+  --tw-blur: blur(8px);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
 .blur-3xl {
   --tw-blur: blur(64px);
   filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
@@ -2417,6 +2418,30 @@ h1, h2, h3, h4, h5, h6 {
 }
 .bg-hero {
     background: var(--gradient-hero);
+    position: relative;
+  }
+/* Grid pattern via pseudo-element - saves 1 DOM node per hero section */
+.bg-hero-grid::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(to right, rgba(255,255,255,0.02) 1px, transparent 1px),
+                       linear-gradient(to bottom, rgba(255,255,255,0.02) 1px, transparent 1px);
+    background-size: 4rem 4rem;
+    pointer-events: none;
+  }
+/* Background blur orbs via pseudo-elements - saves 2-3 DOM nodes per section */
+.bg-hero-blurs::after {
+    content: "";
+    position: absolute;
+    top: 25%;
+    left: 25%;
+    width: 24rem;
+    height: 24rem;
+    background: hsl(174 60% 60% / 0.1);
+    border-radius: 9999px;
+    filter: blur(48px);
+    pointer-events: none;
   }
 .bg-glass {
     background: var(--gradient-glass);
@@ -2433,27 +2458,7 @@ h1, h2, h3, h4, h5, h6 {
     animation: pulse-soft 3s ease-in-out infinite;
   }
 /* Kaagazy logo - dark variant (black text, light backgrounds) */
-.kaagazy-logo-dark-img {
-    height: 2.25rem;  /* 36px */
-    width: auto;
-  }
-@media (min-width: 640px) {
-    .kaagazy-logo-dark-img {
-      height: 2.75rem;  /* 44px */
-      position: relative;
-      top: -0.6rem;
-    }
-  }
 /* Kaagazy logo - light variant (white text, dark backgrounds) */
-.kaagazy-logo-light-img {
-    height: 2rem;  /* 32px */
-    width: auto;
-  }
-@media (min-width: 640px) {
-    .kaagazy-logo-light-img {
-      height: 2.5rem;  /* 40px */
-    }
-  }
 .\[animation-delay\:100ms\] {
   animation-delay: 100ms;
 }
@@ -2472,6 +2477,19 @@ h1, h2, h3, h4, h5, h6 {
 
 /* SwasthiQ Design System - Healthcare Intelligence Platform */
 
+/* INP Performance: eliminate 300ms touch delay on all interactive elements */
+button, a, [role="button"], input, textarea, select, summary {
+  touch-action: manipulation;
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 /* ── Scroll-reveal animations ─────────────────────────────────── */
 /* Elements start hidden, animate when "in-view" class is added  */
 
@@ -2479,13 +2497,19 @@ h1, h2, h3, h4, h5, h6 {
 .reveal-fade-down,
 .reveal-fade-left,
 .reveal-fade-right,
-.reveal-scale,
+.reveal-scale {
+  opacity: 0;
+  will-change: transform, opacity;
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Blur reveal gets separate lighter transition - filter is expensive */
 .reveal-blur {
   opacity: 0;
   will-change: transform, opacity;
   transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
-              transform 0.7s cubic-bezier(0.16, 1, 0.3, 1),
-              filter 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+              transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .reveal-fade-up   { transform: translateY(32px); }
@@ -2493,7 +2517,7 @@ h1, h2, h3, h4, h5, h6 {
 .reveal-fade-left { transform: translateX(-40px); }
 .reveal-fade-right{ transform: translateX(40px); }
 .reveal-scale     { transform: scale(0.92); }
-.reveal-blur      { transform: translateY(16px); filter: blur(6px); }
+.reveal-blur      { transform: translateY(16px); }
 
 .in-view .reveal-fade-up,
 .in-view .reveal-fade-down,
@@ -2716,6 +2740,10 @@ h1, h2, h3, h4, h5, h6 {
   background-color: hsl(var(--teal-400));
 }
 
+.hover\:bg-white\/10:hover {
+  background-color: rgb(255 255 255 / 0.1);
+}
+
 .hover\:text-accent:hover {
   color: hsl(var(--accent));
 }
@@ -2738,10 +2766,6 @@ h1, h2, h3, h4, h5, h6 {
 
 .hover\:text-primary-foreground:hover {
   color: hsl(var(--primary-foreground));
-}
-
-.hover\:text-primary\/90:hover {
-  color: hsl(var(--primary) / 0.9);
 }
 
 .hover\:text-sidebar-accent-foreground:hover {
@@ -3648,6 +3672,10 @@ h1, h2, h3, h4, h5, h6 {
     justify-content: flex-end;
   }
 
+  .sm\:justify-center {
+    justify-content: center;
+  }
+
   .sm\:gap-2\.5 {
     gap: 0.625rem;
   }
@@ -3708,6 +3736,11 @@ h1, h2, h3, h4, h5, h6 {
 
   .sm\:text-left {
     text-align: left;
+  }
+
+  .sm\:text-4xl {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
   }
 
   .data-\[state\=open\]\:sm\:slide-in-from-bottom-full[data-state="open"] {

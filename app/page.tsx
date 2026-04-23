@@ -14,9 +14,9 @@ const CTASection = dynamic(() => import("@/components/CTASection").then(m => ({ 
 
 export const metadata: Metadata = {
   title:
-    "SwasthiQ | AI-Powered EMR & Clinic Management Software for Indian Doctors",
+    "SwasthiQ | AI-Powered EMR for Indian Clinics",
   description:
-    "India's fastest AI-powered EMR and clinic management platform. Kaagazy by SwasthiQ completes OPD documentation in 90 seconds - ABDM compliant, voice AI, digital prescriptions for Indian clinics.",
+    "India's fastest AI-powered EMR. Kaagazy completes OPD notes in 90 seconds with voice AI and digital prescriptions.",
   alternates: {
     canonical: "https://www.swasthiq.in",
     languages: {
@@ -26,9 +26,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "SwasthiQ | AI-Powered EMR & Clinic Management Software for Indian Doctors",
+      "SwasthiQ | AI-Powered EMR for Indian Clinics",
     description:
-      "India's fastest AI-powered EMR and clinic management platform. Kaagazy by SwasthiQ completes OPD documentation in 90 seconds - ABDM compliant, voice AI, digital prescriptions.",
+      "India's fastest AI-powered EMR. Kaagazy completes OPD notes in 90 seconds with voice AI and digital prescriptions.",
     url: "https://www.swasthiq.in",
     images: [
       {
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     title:
-      "SwasthiQ | AI-Powered EMR & Clinic Management Software for Indian Doctors",
+      "SwasthiQ | AI-Powered EMR for Indian Clinics",
     description:
-      "India's fastest AI-powered EMR. OPD documentation in 90 seconds - ABDM compliant, voice AI, digital prescriptions.",
+      "India's fastest AI-powered EMR. OPD notes in 90 seconds with voice AI and digital prescriptions.",
     images: ["/og-image.png"],
   },
 };
@@ -144,11 +144,7 @@ export default function HomePage() {
       {/* Page-level JSON-LD schemas */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify([faqSchema, websiteSchema]) }}
       />
       <Layout>
         <HeroSection />

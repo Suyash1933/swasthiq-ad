@@ -9,12 +9,7 @@ export const CTASection = () => {
   const sectionRef = useScrollReveal({ threshold: 0.2 });
 
   return (
-    <section className="py-12 lg:py-32 bg-hero relative overflow-hidden">
-      {/* Background Elements */}
-      <div className="absolute inset-0" aria-hidden="true">
-        <div className="absolute top-1/2 left-1/4 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl" />
-        <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-teal-400/5 rounded-full blur-3xl" />
-      </div>
+    <section className="py-12 lg:py-32 bg-hero bg-hero-blurs relative overflow-hidden">
 
       <div className="relative container mx-auto px-4 lg:px-8">
         <div ref={sectionRef} className="max-w-4xl mx-auto text-center">

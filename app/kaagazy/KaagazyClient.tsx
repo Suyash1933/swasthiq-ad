@@ -165,10 +165,9 @@ export function KaagazyClient() {
       {/* Marquee Banner */}
       <section className="py-4 bg-accent overflow-hidden">
         <div className="flex animate-marquee whitespace-nowrap">
-          {[...Array(10)].map((_, i) => (
+          {[...Array(4)].map((_, i) => (
             <span key={i} className="mx-8 text-base font-bold tracking-widest text-accent-foreground uppercase">
-              VOICE-TO-NOTE &nbsp;&nbsp;&nbsp;&bull;&nbsp;&nbsp;&nbsp;  AI-SCRIBE &nbsp;&nbsp;&nbsp;&bull;&nbsp;&nbsp;&nbsp; TRANSFORMING CLINICIAN WORKFLOWS &nbsp;&nbsp;&nbsp;&bull;&nbsp;&nbsp;&nbsp;
-              REAL-TIME DOCUMENTATION &nbsp;&nbsp;&nbsp;&bull;&nbsp;&nbsp;&nbsp;  2.5X FASTER NOTES &nbsp;&nbsp;&nbsp;&bull;&nbsp;&nbsp;&nbsp; 
+              VOICE-TO-NOTE &bull; AI-SCRIBE &bull; FASTER CLINICAL DOCUMENTATION &bull;
             </span>
           ))}
         </div>

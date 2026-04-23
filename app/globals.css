@@ -6,6 +6,19 @@
 
 /* SwasthiQ Design System - Healthcare Intelligence Platform */
 
+/* INP Performance: eliminate 300ms touch delay on all interactive elements */
+button, a, [role="button"], input, textarea, select, summary {
+  touch-action: manipulation;
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 @layer base {
   :root {
     /* Core Brand Colors - SwasthiQ Navy (#1C3A6D) & Teal (#4ABFBF to #2D9B9B) */
@@ -166,6 +179,32 @@
 
   .bg-hero {
     background: var(--gradient-hero);
+    position: relative;
+  }
+
+  /* Grid pattern via pseudo-element - saves 1 DOM node per hero section */
+  .bg-hero-grid::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(to right, rgba(255,255,255,0.02) 1px, transparent 1px),
+                       linear-gradient(to bottom, rgba(255,255,255,0.02) 1px, transparent 1px);
+    background-size: 4rem 4rem;
+    pointer-events: none;
+  }
+
+  /* Background blur orbs via pseudo-elements - saves 2-3 DOM nodes per section */
+  .bg-hero-blurs::after {
+    content: "";
+    position: absolute;
+    top: 25%;
+    left: 25%;
+    width: 24rem;
+    height: 24rem;
+    background: hsl(174 60% 60% / 0.1);
+    border-radius: 9999px;
+    filter: blur(48px);
+    pointer-events: none;
   }
 
   .bg-glass {
@@ -225,13 +264,19 @@
 .reveal-fade-down,
 .reveal-fade-left,
 .reveal-fade-right,
-.reveal-scale,
+.reveal-scale {
+  opacity: 0;
+  will-change: transform, opacity;
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Blur reveal gets separate lighter transition - filter is expensive */
 .reveal-blur {
   opacity: 0;
   will-change: transform, opacity;
   transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
-              transform 0.7s cubic-bezier(0.16, 1, 0.3, 1),
-              filter 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+              transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .reveal-fade-up   { transform: translateY(32px); }
@@ -239,7 +284,7 @@
 .reveal-fade-left { transform: translateX(-40px); }
 .reveal-fade-right{ transform: translateX(40px); }
 .reveal-scale     { transform: scale(0.92); }
-.reveal-blur      { transform: translateY(16px); filter: blur(6px); }
+.reveal-blur      { transform: translateY(16px); }
 
 .in-view .reveal-fade-up,
 .in-view .reveal-fade-down,

@@ -56,7 +56,7 @@ export const Navbar = () => {
                 key={link.path}
                 href={link.path}
                 aria-current={isActive(link.path) ? "page" : undefined}
-                className={`text-xs font-semibold tracking-widest transition-all duration-200 pb-1 ${
+                className={`text-xs font-semibold tracking-widest transition-colors duration-200 pb-1 ${
                   isActive(link.path)
                     ? "text-navy-700 border-b-2 border-navy-700"
                     : "text-muted-foreground hover:text-navy-700"
@@ -101,10 +101,11 @@ export const Navbar = () => {
         {isOpen && (
           <motion.div
             id="mobile-menu"
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: "auto" }}
-            exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden bg-white border-b border-border"
+            initial={{ opacity: 0, maxHeight: 0 }}
+            animate={{ opacity: 1, maxHeight: 400 }}
+            exit={{ opacity: 0, maxHeight: 0 }}
+            transition={{ duration: 0.2, ease: "easeOut" }}
+            className="lg:hidden bg-white border-b border-border overflow-hidden"
           >
             <div className="container mx-auto px-6 py-4 space-y-1">
               {navLinks.map((link) => (

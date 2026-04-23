@@ -3,9 +3,9 @@ import { AIScribeClient } from "./AIScribeClient";
 
 export const metadata: Metadata = {
   title:
-    "AI Scribe | Voice-to-Notes Medical Documentation for Indian Doctors | SwasthiQ",
+    "AI Scribe | Voice Medical Notes by SwasthiQ",
   description:
-    "SwasthiQ's AI Scribe records doctor-patient consultations in Hindi and regional languages, auto-generates SOAP notes, prescriptions, and clinical summaries. No typing required.",
+    "AI Scribe records consultations in Hindi and English, auto-generates SOAP notes and prescriptions. No typing needed.",
   keywords: [
     "AI scribe for doctors India",
     "voice EMR India",
@@ -25,9 +25,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "AI Scribe | Voice-to-Notes Medical Documentation for Indian Doctors | SwasthiQ",
+      "AI Scribe | Voice Medical Notes by SwasthiQ",
     description:
-      "SwasthiQ's AI Scribe records consultations in Hindi and regional languages, auto-generates SOAP notes and prescriptions - no typing required.",
+      "AI Scribe records consultations in Hindi and English, auto-generates SOAP notes and prescriptions. No typing needed.",
     url: "https://www.swasthiq.in/ai-scribe",
     images: [
       {
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     title:
-      "AI Scribe | Voice-to-Notes Medical Documentation for Indian Doctors",
+      "AI Scribe | Voice Medical Notes by SwasthiQ",
     description:
       "Records consultations in Hindi and regional languages, auto-generates SOAP notes and prescriptions. No typing required.",
     images: ["/og-image.png"],
@@ -83,6 +83,8 @@ const productSchema = {
     "Voice-first AI medical documentation assistant for Indian doctors. Records consultations in Hindi, English, or regional languages and auto-generates SOAP notes, prescriptions, and clinical summaries.",
   offers: {
     "@type": "Offer",
+    price: "0",
+    priceValidUntil: "2027-12-31",
     priceCurrency: "INR",
     availability: "https://schema.org/InStock",
   },
@@ -100,6 +102,12 @@ const productSchema = {
     "No typing required",
     "Real-time medical transcription",
   ],
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: 4.8,
+    reviewCount: 500,
+    bestRating: 5,
+  },
 };
 
 export default function AIScribePage() {

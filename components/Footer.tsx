@@ -26,11 +26,6 @@ const footerLinks = {
       external: true,
     },
   ],
-  // resources: [
-  //   { name: "Documentation", path: "#" },
-  //   { name: "Privacy Policy", path: "#" },
-  //   { name: "Terms of Service", path: "#" },
-  // ],
 };
 
 const socialLinks = [
@@ -144,25 +139,6 @@ export const Footer = () => {
               ))}
             </ul>
           </div>
-
-          {/* Resources */}
-          {/* <div className="lg:col-span-2">
-            <h3 className="font-display font-semibold text-primary-foreground mb-3">
-              Resources
-            </h3>
-            <ul className="space-y-2.5">
-              {footerLinks.resources.map((link) => (
-                <li key={link.name}>
-                  <Link
-                    href={link.path}
-                    className="text-sm text-navy-300 hover:text-accent transition-colors"
-                  >
-                    {link.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div> */}
 
           {/* Get in Touch - spans 3 cols */}
           <div className="lg:col-span-3">

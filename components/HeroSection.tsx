@@ -21,21 +21,11 @@ const stats = [
 export const HeroSection = () => {
   return (
     <section
-      className="relative min-h-[90vh] bg-hero overflow-hidden"
+      className="relative min-h-[90vh] bg-hero bg-hero-grid bg-hero-blurs overflow-hidden"
       aria-label="SwasthiQ - AI-Powered EMR for Indian Clinics"
     >
-      {/* Background Elements */}
-      <div className="absolute inset-0" aria-hidden="true">
-        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl" />
-        <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-teal-400/5 rounded-full blur-3xl" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-gradient-radial from-teal-500/5 to-transparent rounded-full" />
-      </div>
-
-      {/* Grid Pattern */}
-      <div
-        className="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:4rem_4rem]"
-        aria-hidden="true"
-      />
+      {/* Single decorative blur - others via CSS pseudo-elements */}
+      <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-teal-400/5 rounded-full blur-3xl" aria-hidden="true" />
 
       <div className="relative container mx-auto px-4 lg:px-8 pt-16 lg:pt-32 pb-16 lg:pb-24">
         <div className="max-w-5xl mx-auto text-center">
