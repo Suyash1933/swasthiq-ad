@@ -340,6 +340,9 @@ export function AboutClient() {
               Have questions about SwasthiQ or want to partner with us?
               We&apos;d love to hear from you.
             </p>
+            <p className="text-navy-300 text-sm mb-4 max-w-xl mx-auto reveal-fade-up delay-100">
+              We are backed by a team of engineers, healthcare professionals, and product builders who understand the Indian healthcare system inside out. Our mission is to make every clinic in India digital, connected, and efficient.
+            </p>
             <div
               className="flex flex-wrap justify-center gap-4 reveal-fade-up delay-200"
             >

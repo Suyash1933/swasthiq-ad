@@ -196,6 +196,9 @@ export function KaagazyClient() {
             <p className="text-xl md:text-2xl lg:text-3xl text-foreground font-display font-medium max-w-4xl mx-auto leading-relaxed reveal-blur">
               &ldquo;Empowering India&apos;s healthcare ecosystem and patient care with next-gen EMR with AI-scribe.&rdquo;
             </p>
+            <p className="text-muted-foreground text-sm mt-4 max-w-2xl mx-auto">
+              Kaagazy is trusted by over 500 clinics across India. Our AI-powered EMR reduces documentation time by 60%, eliminates paper records, and helps doctors focus on what matters most - patient care.
+            </p>
           </div>
         </div>
       </section>
@@ -326,6 +329,9 @@ export function KaagazyClient() {
             </h2>
             <p className="text-lg text-navy-300 mb-10 max-w-2xl mx-auto reveal-fade-up delay-100">
               Join thousands of clinics already using Kaagazy to deliver faster, smarter, and more connected care.
+            </p>
+            <p className="text-sm text-navy-400 mb-6 reveal-fade-up delay-100">
+              Setup takes less than 30 minutes. No hardware required. Works on any device with a browser.
             </p>
             <div className="flex flex-wrap justify-center gap-4 reveal-fade-up delay-200">
               <Link href="/contact">

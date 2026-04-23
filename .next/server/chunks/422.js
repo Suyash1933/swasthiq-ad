@@ -1,0 +1,1 @@
+"use strict";exports.id=422,exports.ids=[422],exports.modules={5422:(e,s,t)=>{t.r(s),t.d(s,{CTASection:()=>r});let r=(0,t(8570).createProxy)(String.raw`C:\Users\mishr\OneDrive\Documents\swasthiq-website\components\CTASection.tsx#CTASection`)}};

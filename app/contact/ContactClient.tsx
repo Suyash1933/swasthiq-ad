@@ -301,6 +301,16 @@ export function ContactClient() {
                   )}
                 </Button>
 
+                <div className="mt-8 pt-6 border-t border-border">
+                  <h3 className="font-semibold text-foreground mb-3">What Happens After You Submit?</h3>
+                  <ol className="space-y-2 text-sm text-muted-foreground list-decimal list-inside">
+                    <li>Our team reviews your request within 24 hours</li>
+                    <li>We schedule a personalized 15-minute demo call</li>
+                    <li>You get a hands-on walkthrough of Kaagazy EMR and AI Scribe</li>
+                    <li>We help you set up your clinic account in under 30 minutes</li>
+                  </ol>
+                </div>
+
                 {submitStatus === "success" && (
                   <p className="text-sm text-green-600 dark:text-green-400 text-center">
                     ✅ Message sent! We&apos;ll get back to you within 24 hours.

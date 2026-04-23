@@ -96,6 +96,9 @@ records and lab integrations - SwasthiQ connects every
 touchpoint of Indian healthcare into one paperless,
 ABDM-compliant platform."
             </p>
+            <p className="text-navy-300 max-w-3xl mx-auto mt-4 reveal-fade-up delay-200">
+              From patient registration to prescription delivery, from lab reports to insurance claims - SwasthiQ connects every step of the healthcare journey into one seamless, paperless workflow.
+            </p>
           </div>
         </div>
       </section>

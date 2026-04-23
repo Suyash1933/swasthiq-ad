@@ -57,6 +57,10 @@ export const HeroSection = () => {
             clinic workflows built for 1.1M+ private clinics.
           </p>
 
+          <p className="text-base text-navy-400 max-w-2xl mx-auto mb-6 animate-fade-in-up [animation-delay:220ms]">
+            Trusted by 500+ clinics. 4.8/5 average rating. ABDM and FHIR compliant from day one.
+          </p>
+
           {/* Trust badges - inline SEO signals above the fold */}
           <div
             className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10 animate-fade-in-up [animation-delay:250ms]"

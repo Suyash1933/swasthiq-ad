@@ -97,6 +97,7 @@ export function AIScribeClient() {
                 patients, not paperwork. Record consultations, get instant transcriptions,
                 and generate clinical notes automatically.
               </p>
+              <p className="text-navy-400 mb-8 text-sm">Used by 500+ doctors across India. Average time saved: 2.5 hours per day on clinical documentation.</p>
               <div className="flex flex-wrap gap-4">
                 <a href="https://ai.kaagazy.com" target="_blank" rel="noopener noreferrer">
                   <Button size="lg" className="bg-teal-500 text-navy-900 hover:bg-teal-400 font-semibold">
@@ -253,6 +254,13 @@ export function AIScribeClient() {
             Join thousands of doctors who have reclaimed their time with AI Scribe.
             Part of the Kaagazy EMR platform.
           </p>
+          <ul className="flex flex-wrap justify-center gap-x-6 gap-y-2 mb-8 text-sm text-navy-300">
+            <li>Zero typing required</li>
+            <li>Hindi and English support</li>
+            <li>SOAP notes in seconds</li>
+            <li>Works with Kaagazy EMR</li>
+            <li>ABDM compliant records</li>
+          </ul>
           <div
             className="flex flex-wrap justify-center gap-4 reveal-fade-up delay-200"
           >

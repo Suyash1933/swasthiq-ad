@@ -1,0 +1,1 @@
+"use strict";exports.id=594,exports.ids=[594],exports.modules={3594:(t,e,o)=>{o.r(e),o.d(e,{DoctorQuotesSection:()=>s});let s=(0,o(8570).createProxy)(String.raw`C:\Users\mishr\OneDrive\Documents\swasthiq-website\components\DoctorQuotesSection.tsx#DoctorQuotesSection`)}};
