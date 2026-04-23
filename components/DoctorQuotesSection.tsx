@@ -72,6 +72,16 @@ export const DoctorQuotesSection = () => {
               itemScope
               itemType="https://schema.org/Review"
             >
+              {/* Required: what is being reviewed */}
+              <div itemProp="itemReviewed" itemScope itemType="https://schema.org/SoftwareApplication" className="hidden">
+                <meta itemProp="name" content="Kaagazy EMR by SwasthiQ" />
+                <meta itemProp="applicationCategory" content="HealthApplication" />
+              </div>
+              <div itemProp="reviewRating" itemScope itemType="https://schema.org/Rating" className="hidden">
+                <meta itemProp="ratingValue" content={String(item.stars)} />
+                <meta itemProp="bestRating" content="5" />
+              </div>
+
               {/* Stars */}
               <div className="flex items-center gap-1 mb-4" aria-label={`${item.stars} out of 5 stars`}>
                 {Array.from({ length: item.stars }).map((_, i) => (

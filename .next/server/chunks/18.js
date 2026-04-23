@@ -1,0 +1,1 @@
+"use strict";exports.id=18,exports.ids=[18],exports.modules={7018:(s,e,t)=>{t.r(e),t.d(e,{EcosystemSection:()=>o});let o=(0,t(8570).createProxy)(String.raw`C:\Users\mishr\OneDrive\Documents\swasthiq-website\components\EcosystemSection.tsx#EcosystemSection`)}};

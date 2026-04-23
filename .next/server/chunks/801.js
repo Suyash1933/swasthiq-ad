@@ -1,0 +1,1 @@
+"use strict";exports.id=801,exports.ids=[801],exports.modules={1801:(e,s,t)=>{t.r(s),t.d(s,{FAQSection:()=>r});let r=(0,t(8570).createProxy)(String.raw`C:\Users\mishr\OneDrive\Documents\swasthiq-website\components\FAQSection.tsx#FAQSection`)}};
