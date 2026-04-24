@@ -38,6 +38,9 @@ const quotes = [
   },
 ];
 
+// Compute aggregateRating from actual reviews on this page
+const avgRating = quotes.reduce((sum, q) => sum + q.stars, 0) / quotes.length;
+
 // JSON-LD Review schema for Google rich results (star ratings in search)
 const reviewSchema = {
   "@context": "https://schema.org",
@@ -45,6 +48,18 @@ const reviewSchema = {
   name: "Kaagazy EMR by SwasthiQ",
   applicationCategory: "HealthApplication",
   operatingSystem: "Web, iOS, Android",
+  offers: {
+    "@type": "Offer",
+    priceCurrency: "INR",
+    availability: "https://schema.org/InStock",
+  },
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: avgRating,
+    reviewCount: quotes.length,
+    bestRating: 5,
+    worstRating: 1,
+  },
   review: quotes.map((item) => ({
     "@type": "Review",
     reviewRating: {

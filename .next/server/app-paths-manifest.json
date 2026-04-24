@@ -1,5 +1,5 @@
 {
-  "/products/page": "app/products/page.js",
-  "/page": "app/page.js",
-  "/sitemap.xml/[[...__metadata_id__]]/route": "app/sitemap.xml/[[...__metadata_id__]]/route.js"
+  "/opengraph-image/[[...__metadata_id__]]/route": "app/opengraph-image/[[...__metadata_id__]]/route.js",
+  "/products/opengraph-image/[[...__metadata_id__]]/route": "app/products/opengraph-image/[[...__metadata_id__]]/route.js",
+  "/page": "app/page.js"
 }
