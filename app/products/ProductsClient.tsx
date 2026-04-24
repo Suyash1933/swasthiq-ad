@@ -444,7 +444,7 @@ seamless access to your clinic's records, anytime.
               For every clinic size"
             </span>
             <h2 className="text-3xl md:text-4xl font-display font-bold text-foreground mb-4">
-              EMR software pricing for Indian clinics, hospitals & healthcare networks"
+              EMR software pricing for Indian clinics, hospitals & healthcare networks
             </h2>
             <p className="text-lg text-muted-foreground mb-8">
               Whether you run a solo OPD, a multi-speciality clinic, or
