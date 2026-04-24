@@ -38,12 +38,40 @@ const quotes = [
   },
 ];
 
+// JSON-LD Review schema for Google rich results (star ratings in search)
+const reviewSchema = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  name: "Kaagazy EMR by SwasthiQ",
+  applicationCategory: "HealthApplication",
+  operatingSystem: "Web, iOS, Android",
+  review: quotes.map((item) => ({
+    "@type": "Review",
+    reviewRating: {
+      "@type": "Rating",
+      ratingValue: item.stars,
+      bestRating: 5,
+    },
+    author: {
+      "@type": "Person",
+      name: item.name,
+    },
+    reviewBody: item.quote,
+  })),
+};
+
 export const DoctorQuotesSection = () => {
   const headerRef = useScrollReveal();
   const gridRef = useScrollReveal({ threshold: 0.08 });
   const trustRef = useScrollReveal({ threshold: 0.3 });
 
   return (
+    <>
+    {/* Review JSON-LD for Google star rating rich results */}
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+    />
     <section
       className="py-12 lg:py-32 bg-background"
       aria-label="Doctor testimonials and trust signals"
@@ -69,28 +97,7 @@ export const DoctorQuotesSection = () => {
             <figure
               key={index}
               className="relative p-5 sm:p-8 rounded-2xl bg-card border border-border hover:border-accent/30 hover:shadow-card transition-all duration-300 reveal-fade-up"
-              itemScope
-              itemType="https://schema.org/Review"
             >
-              {/* Required: what is being reviewed - full SoftwareApplication with all required fields */}
-              <div itemProp="itemReviewed" itemScope itemType="https://schema.org/SoftwareApplication" className="hidden">
-                <meta itemProp="name" content="Kaagazy EMR by SwasthiQ" />
-                <meta itemProp="applicationCategory" content="HealthApplication" />
-                <meta itemProp="operatingSystem" content="Web, iOS, Android" />
-                <div itemProp="offers" itemScope itemType="https://schema.org/Offer">
-                  <meta itemProp="price" content="0" />
-                  <meta itemProp="priceCurrency" content="INR" />
-                </div>
-                <div itemProp="aggregateRating" itemScope itemType="https://schema.org/AggregateRating">
-                  <meta itemProp="ratingValue" content="4.8" />
-                  <meta itemProp="reviewCount" content="500" />
-                  <meta itemProp="bestRating" content="5" />
-                </div>
-              </div>
-              <div itemProp="reviewRating" itemScope itemType="https://schema.org/Rating" className="hidden">
-                <meta itemProp="ratingValue" content={String(item.stars)} />
-                <meta itemProp="bestRating" content="5" />
-              </div>
 
               {/* Stars */}
               <div className="flex items-center gap-1 mb-4" aria-label={`${item.stars} out of 5 stars`}>
@@ -114,7 +121,6 @@ export const DoctorQuotesSection = () => {
               {/* Quote text */}
               <blockquote
                 className="text-foreground leading-relaxed mb-6 text-base"
-                itemProp="reviewBody"
               >
                 &ldquo;{item.quote}&rdquo;
               </blockquote>
@@ -135,11 +141,8 @@ export const DoctorQuotesSection = () => {
                 <div>
                   <div
                     className="font-semibold text-foreground text-sm"
-                    itemProp="author"
-                    itemScope
-                    itemType="https://schema.org/Person"
                   >
-                    <span itemProp="name">{item.name}</span>
+                    <span>{item.name}</span>
                   </div>
                   <div className="text-xs text-muted-foreground">
                     {item.specialty} · {item.location}
@@ -171,5 +174,6 @@ export const DoctorQuotesSection = () => {
         </div>
       </div>
     </section>
+    </>
   );
 };

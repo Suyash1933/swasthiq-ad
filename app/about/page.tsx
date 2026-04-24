@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import { AboutClient } from "./AboutClient";
 
 export const metadata: Metadata = {
-  title: "About SwasthiQ | India's Healthcare Company",
+  title: "About - India's Healthcare Company",
   description:
     "SwasthiQ is building India's connected healthcare ecosystem with AI-powered EMR and digital health tools.",
   alternates: {
     canonical: "https://www.swasthiq.in/about",
   },
   openGraph: {
-    title: "About SwasthiQ | India's Healthcare Company",
+    title: "About - India's Healthcare Company",
     description:
       "SwasthiQ is building India's connected healthcare ecosystem with AI-powered EMR and digital health tools.",
     url: "https://www.swasthiq.in/about",
@@ -23,12 +23,68 @@ export const metadata: Metadata = {
     ],
   },
   twitter: {
-    title: "About SwasthiQ | India's Healthcare Company",
+    title: "About - India's Healthcare Company",
     description:
       "SwasthiQ is building India's connected healthcare ecosystem with AI-powered EMR and digital health tools.",
     images: ["/og-image.png"],
   },
 };
+
+const founderSchemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: "Siddharth Sharma",
+    jobTitle: "Co-Founder",
+    description:
+      "Siddharth leads product and technology at SwasthiQ. Background in software engineering at Amazon and Kotak Mahindra Bank, building scalable healthcare systems.",
+    url: "https://www.swasthiq.in/about",
+    sameAs: ["https://www.linkedin.com/in/siddharthsharma07"],
+    email: "sid@swasthiq.in",
+    worksFor: {
+      "@type": "Organization",
+      name: "SwasthiQ",
+      url: "https://www.swasthiq.in",
+    },
+    alumniOf: [
+      { "@type": "Organization", name: "Amazon" },
+      { "@type": "Organization", name: "Kotak Mahindra Bank" },
+    ],
+    knowsAbout: [
+      "AI-powered EMR",
+      "Healthcare technology",
+      "Clinic management software",
+      "ABDM compliance",
+      "Product engineering",
+    ],
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: "Yagya Mittal",
+    jobTitle: "Co-Founder",
+    description:
+      "Yagya brings vision, people, and execution together at SwasthiQ. His personal experience with family health challenges shaped his dedication to building connected healthcare.",
+    url: "https://www.swasthiq.in/about",
+    sameAs: ["https://www.linkedin.com/in/yagyamittal"],
+    email: "yagya@swasthiq.in",
+    worksFor: {
+      "@type": "Organization",
+      name: "SwasthiQ",
+      url: "https://www.swasthiq.in",
+    },
+    alumniOf: [
+      { "@type": "Organization", name: "UK Stage" },
+      { "@type": "Organization", name: "Muzi Connect" },
+    ],
+    knowsAbout: [
+      "Healthcare operations",
+      "Community building",
+      "Connected healthcare ecosystems",
+      "Digital health infrastructure",
+    ],
+  },
+];
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -56,6 +112,13 @@ export default function AboutPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
+      {founderSchemas.map((schema, i) => (
+        <script
+          key={i}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      ))}
       <AboutClient />
     </>
   );

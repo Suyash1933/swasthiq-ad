@@ -137,10 +137,15 @@ const websiteSchema = {
 export default function HomePage() {
   return (
     <>
-      {/* Page-level JSON-LD schemas */}
+      {/* FAQPage schema - separate script for Google rich results eligibility */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify([faqSchema, websiteSchema]) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      {/* WebSite schema - separate for sitelinks searchbox */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
       />
       <Layout>
         <HeroSection />

@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import { EmployeeLeavePolicyClient } from "./EmployeeLeavePolicyClient";
 
 export const metadata: Metadata = {
-  title: "Employee Leave Policy | SwasthiQ",
+  title: "Employee Leave Policy",
   description:
     "Comprehensive employee leave policy for Kaagazy Technologies Pvt Ltd, covering leave types, entitlements, holidays, and approval processes.",
   alternates: {
     canonical: "https://www.swasthiq.in/company/policies/employee-leave",
   },
   openGraph: {
-    title: "Employee Leave Policy | SwasthiQ",
+    title: "Employee Leave Policy",
     description: "Comprehensive employee leave policy for Kaagazy Technologies Pvt Ltd.",
     url: "https://www.swasthiq.in/company/policies/employee-leave",
   },

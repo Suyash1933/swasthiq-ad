@@ -103,7 +103,10 @@ const organizationSchema = {
   description:
     "SwasthiQ is India's AI-powered connected healthcare ecosystem - combining Kaagazy EMR, AI Scribe, and digital health infrastructure to help 1.1M+ private clinics go paperless and deliver ABDM-compliant care.",
   foundingDate: "2023",
-  founders: [{ "@type": "Person", name: "SwasthiQ Team" }],
+  founders: [
+    { "@type": "Person", name: "Siddharth Sharma" },
+    { "@type": "Person", name: "Yagya Mittal" },
+  ],
   areaServed: {
     "@type": "Country",
     name: "India",
@@ -135,8 +138,6 @@ const softwareApplicationSchema = {
     "Kaagazy is India's fastest AI-powered EMR and clinic management software. Complete OPD documentation in 90 seconds with voice AI, digital prescriptions, and ABDM-compliant records.",
   offers: {
     "@type": "Offer",
-    price: "0",
-    priceValidUntil: "2027-12-31",
     priceCurrency: "INR",
     availability: "https://schema.org/InStock",
   },
@@ -154,12 +155,6 @@ const softwareApplicationSchema = {
     "Hindi and regional language support",
     "FHIR compliant data standards",
   ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: 4.8,
-    reviewCount: 500,
-    bestRating: 5,
-  },
 };
 
 export default function RootLayout({
@@ -170,11 +165,18 @@ export default function RootLayout({
   return (
     <html lang="en-IN" className={`${inter.variable} ${plusJakarta.variable}`}>
       <head>
-        {/* Combined JSON-LD schemas */}
+        {/* Organization schema */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify([organizationSchema, softwareApplicationSchema]),
+            __html: JSON.stringify(organizationSchema),
+          }}
+        />
+        {/* SoftwareApplication schema */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(softwareApplicationSchema),
           }}
         />
       </head>

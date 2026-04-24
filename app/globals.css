@@ -11,11 +11,31 @@ button, a, [role="button"], input, textarea, select, summary {
   touch-action: manipulation;
 }
 
-/* Reduce motion for users who prefer it */
+/* Accessibility: users with motion sensitivity see content immediately, no animation */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
     transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
+
+  /* Scroll-reveal elements: show immediately, no hidden state */
+  .reveal-fade-up,
+  .reveal-fade-down,
+  .reveal-fade-left,
+  .reveal-fade-right,
+  .reveal-scale,
+  .reveal-blur {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+  }
+
+  /* CSS entrance animations: show immediately */
+  .animate-fade-in-up {
+    opacity: 1 !important;
+    transform: none !important;
   }
 }
 

@@ -3,7 +3,7 @@ import { ContactClient } from "./ContactClient";
 
 export const metadata: Metadata = {
   title:
-    "Contact SwasthiQ | Book a Free EMR Demo",
+    "Contact - Book a Free EMR Demo",
   description:
     "Book a free demo of Kaagazy EMR and AI Scribe. Go paperless in 30 minutes with SwasthiQ.",
   alternates: {
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "Contact SwasthiQ | Book a Free EMR Demo",
+      "Contact - Book a Free EMR Demo",
     description:
       "Book a free demo of Kaagazy EMR and AI Scribe. Go paperless in 30 minutes with SwasthiQ.",
     url: "https://www.swasthiq.in/contact",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     title:
-      "Contact SwasthiQ | Book a Free EMR Demo",
+      "Contact - Book a Free EMR Demo",
     description:
       "Book a free demo of Kaagazy EMR and AI Scribe. Go paperless in 30 minutes with SwasthiQ.",
     images: ["/og-image.png"],

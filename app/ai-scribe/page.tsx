@@ -3,7 +3,7 @@ import { AIScribeClient } from "./AIScribeClient";
 
 export const metadata: Metadata = {
   title:
-    "AI Scribe | Voice Medical Notes by SwasthiQ",
+    "AI Scribe - Voice Medical Notes",
   description:
     "AI Scribe records consultations in Hindi and English, auto-generates SOAP notes and prescriptions. No typing needed.",
   keywords: [
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "AI Scribe | Voice Medical Notes by SwasthiQ",
+      "AI Scribe - Voice Medical Notes",
     description:
       "AI Scribe records consultations in Hindi and English, auto-generates SOAP notes and prescriptions. No typing needed.",
     url: "https://www.swasthiq.in/ai-scribe",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     title:
-      "AI Scribe | Voice Medical Notes by SwasthiQ",
+      "AI Scribe - Voice Medical Notes",
     description:
       "Records consultations in Hindi and regional languages, auto-generates SOAP notes and prescriptions. No typing required.",
     images: ["/og-image.png"],
@@ -79,8 +79,6 @@ const productSchema = {
     "Voice-first AI medical documentation assistant for Indian doctors. Records consultations in Hindi, English, or regional languages and auto-generates SOAP notes, prescriptions, and clinical summaries.",
   offers: {
     "@type": "Offer",
-    price: "0",
-    priceValidUntil: "2027-12-31",
     priceCurrency: "INR",
     availability: "https://schema.org/InStock",
   },
@@ -98,12 +96,6 @@ const productSchema = {
     "No typing required",
     "Real-time medical transcription",
   ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: 4.8,
-    reviewCount: 500,
-    bestRating: 5,
-  },
 };
 
 export default function AIScribePage() {

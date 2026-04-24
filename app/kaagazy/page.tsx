@@ -3,7 +3,7 @@ import { KaagazyClient } from "./KaagazyClient";
 
 export const metadata: Metadata = {
   title:
-    "Kaagazy | AI-Powered EMR by SwasthiQ",
+    "Kaagazy - AI-Powered EMR",
   description:
     "India's fastest AI-powered EMR. Complete OPD notes in 90 seconds with voice AI and ABDM-compliant records.",
   keywords: [
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "Kaagazy | AI-Powered EMR by SwasthiQ",
+      "Kaagazy - AI-Powered EMR",
     description:
       "India's fastest AI-powered EMR. OPD notes in 90 seconds with voice AI and ABDM-compliant records.",
     url: "https://www.swasthiq.in/kaagazy",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     title:
-      "Kaagazy | AI-Powered EMR by SwasthiQ",
+      "Kaagazy - AI-Powered EMR",
     description:
       "Complete OPD documentation in 90 seconds with voice AI, digital prescriptions, and ABDM-compliant records.",
     images: ["/og-image.png"],
@@ -79,8 +79,6 @@ const productSchema = {
     "Kaagazy is India's fastest AI-powered EMR and clinic management software. Complete OPD documentation in 90 seconds with voice AI, digital prescriptions, and ABDM-compliant records.",
   offers: {
     "@type": "Offer",
-    price: "0",
-    priceValidUntil: "2027-12-31",
     priceCurrency: "INR",
     availability: "https://schema.org/InStock",
   },
@@ -99,12 +97,6 @@ const productSchema = {
     "SOAP note auto-generation",
     "WhatsApp prescription sharing",
   ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: 4.8,
-    reviewCount: 500,
-    bestRating: 5,
-  },
 };
 
 export default function KaagazyPage() {

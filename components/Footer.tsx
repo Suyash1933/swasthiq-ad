@@ -20,11 +20,6 @@ const footerLinks = {
   company: [
     { name: "About Us", path: "/about" },
     { name: "Contact Us", path: "/contact" },
-    {
-      name: "Careers",
-      path: "https://www.linkedin.com/company/swasthiq/jobs/",
-      external: true,
-    },
   ],
 };
 
@@ -118,23 +113,12 @@ export const Footer = () => {
             <ul className="space-y-2.5">
               {footerLinks.company.map((link) => (
                 <li key={link.name}>
-                  {link.external ? (
-                    <a
-                      href={link.path}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-sm text-navy-300 hover:text-accent transition-colors"
-                    >
-                      {link.name}
-                    </a>
-                  ) : (
-                    <Link
-                      href={link.path}
-                      className="text-sm text-navy-300 hover:text-accent transition-colors"
-                    >
-                      {link.name}
-                    </Link>
-                  )}
+                  <Link
+                    href={link.path}
+                    className="text-sm text-navy-300 hover:text-accent transition-colors"
+                  >
+                    {link.name}
+                  </Link>
                 </li>
               ))}
             </ul>
